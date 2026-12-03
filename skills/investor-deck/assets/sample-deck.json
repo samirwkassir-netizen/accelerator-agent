@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "company": "Dukkan Ads",
+  "tagline": "We run the ads for Beirut's small shops.",
+  "accent": "#7a1f2a",
+  "illustrative": "Illustrative example. Not real figures.",
+  "slides": [
+    {
+      "type": "title",
+      "id": "title",
+      "kicker": "The plan for our first round",
+      "presenter": "Maya and Karim, founders",
+      "date": "December 2026",
+      "notes": "This is a sample deck. The company, the founders and every number are made up to show the format. We are Dukkan Ads. Dukkan means small shop. We run online ads for small shops in Beirut."
+    },
+    {
+      "type": "problem",
+      "id": "problem",
+      "headline": "Small shops pay for ads and cannot tell if they work.",
+      "points": [
+        { "title": "They boost a post and hope." },
+        { "title": "Agencies charge more than the ads earn." },
+        { "title": "Freelancers leave after a month." }
+      ],
+      "notes": "A bakery owner boosts a post and hopes. Click. An agency costs more than the ads bring in. Click. A freelancer is cheap and gone in a month. So the owner never learns if the money worked."
+    },
+    {
+      "type": "solution",
+      "id": "solution",
+      "headline": "A flat $300 a month. One page that shows if the ads paid.",
+      "points": [
+        { "title": "We set up the ads and the tracking." },
+        { "title": "We change them every week." },
+        { "title": "The owner gets one page: money in, money out." }
+      ],
+      "source": "Illustrative price. Sample model, base case: 06-forecast-valuation/model-summary.json.",
+      "notes": "We charge a flat 300 dollars a month. We set everything up. Click. We improve the ads every week. Click. Once a month the owner gets one page: money spent, money earned."
+    },
+    {
+      "type": "statement",
+      "id": "why-now",
+      "kicker": "Why now",
+      "text": "Every shop is on Instagram now. Almost _none_ of them can {measure} it.",
+      "notes": "Why now. The shops already moved online. Click. Almost none of them can, click, measure what their ads do."
+    },
+    {
+      "type": "timeline",
+      "id": "progress",
+      "kicker": "Where we are",
+      "headline": "No clients yet. This is the plan, with dates.",
+      "items": [
+        { "label": "Dec 2026", "kicker": "Today", "title": "Two founders and $5,000 of our own money" },
+        { "label": "Jan 2027", "kicker": "Next", "title": "First paying clients" },
+        { "label": "Dec 2027", "kicker": "Year one", "title": "18 clients and break-even" },
+        { "label": "Jan 2028", "kicker": "Then", "title": "First outside money: $20,000" }
+      ],
+      "source": "Illustrative. Sample model, base case: 06-forecast-valuation/model-summary.json.",
+      "notes": "We have no clients yet, and we will not pretend we do. We start in January with 5,000 dollars of our own. Click through the dates: first clients, 18 clients and break-even in a year, then our first outside money."
+    },
+    {
+      "type": "market",
+      "id": "market",
+      "headline": "We need 57 of Beirut's 4,000 shops.",
+      "tam": { "value": "$43.2M", "label": "Small businesses in Lebanon", "math": "12,000 businesses × $3,600 a year" },
+      "sam": { "value": "$14.4M", "label": "In Greater Beirut, already buying ads", "math": "4,000 businesses × $3,600 a year" },
+      "som": { "value": "$205k", "label": "Our clients by the end of 2029", "math": "57 clients × $3,600 a year" },
+      "source": "Illustrative counts, not real: a real deck cites the ledger for each. Price: sample model, base case.",
+      "notes": "We count from the bottom up. One client pays 3,600 dollars a year at today's price. Click. About 4,000 Beirut shops already buy ads. Click. Our base case needs 57 of them by the end of 2029."
+    },
+    {
+      "type": "comparison",
+      "id": "alternatives",
+      "kicker": "Alternatives",
+      "headline": "The only option that is both cheap and measured.",
+      "columns": ["Dukkan Ads", "Big agency", "Freelancer", "Do it yourself"],
+      "rows": [
+        { "label": "A price a small shop can pay", "values": [true, false, true, true] },
+        { "label": "Tracks sales, not likes", "values": [true, true, false, false] },
+        { "label": "Changes the ads every week", "values": [true, true, false, false] },
+        { "label": "Still there next year", "values": [true, true, false, true] }
+      ],
+      "notes": "Shops have three other choices. An agency measures well and costs too much. A freelancer is cheap and does not track sales. Doing it yourself is free and blind. Click to show our column."
+    },
+    {
+      "type": "business-model",
+      "id": "model",
+      "headline": "One account manager brings in $6,000 a month.",
+      "parts": [
+        { "value": "$300", "label": "per client, per month" },
+        { "value": "20", "label": "clients per account manager" },
+        { "value": "$6,000", "label": "revenue per manager, per month" }
+      ],
+      "facts": "Serving a client costs $75 a month. Gross margin: 75%.",
+      "source": "Illustrative. Sample model, base case: 06-forecast-valuation/model-summary.json.",
+      "notes": "The model is simple. 300 dollars a month per client. Click. One account manager handles 20 clients. Click. That is 6,000 dollars a month, and we keep 75 cents of each dollar after serving the client."
+    },
+    {
+      "type": "stat",
+      "id": "break-even",
+      "kicker": "Forecast, base case",
+      "value": "12",
+      "label": "months to break even in the base case. In the bear case, 29.",
+      "source": "Illustrative. Sample model: 06-forecast-valuation/model-summary.json.",
+      "notes": "In the base case we break even in month twelve. If sales are slow and clients leave faster, it takes 29 months. We show you both."
+    },
+    {
+      "type": "line-chart",
+      "id": "forecast",
+      "kicker": "Forecast, three cases",
+      "headline": "Base case: about $195,000 of revenue in 2029.",
+      "x": ["2027", "2028", "2029"],
+      "y_prefix": "$",
+      "series": [
+        { "name": "Base", "values": [39202, 112321, 194797], "forecast": true, "display": "$195k" },
+        { "name": "Bull", "values": [69330, 214208, 394774], "forecast": true, "display": "$395k" },
+        { "name": "Bear", "values": [10629, 33075, 51694], "forecast": true, "display": "$52k" }
+      ],
+      "source": "Illustrative. Sample model, three cases: 06-forecast-valuation/model-summary.json.",
+      "notes": "These are forecasts, so the lines are dotted. Base case: about 39,000 dollars in 2027 and 195,000 in 2029. Click for the bull case. Click for the bear case, where we stay a two-person shop."
+    },
+    {
+      "type": "team",
+      "id": "team",
+      "headline": "One of us runs the ads. One of us knows the shops.",
+      "members": [
+        { "name": "Maya", "role": "Runs the ads", "why": "Four years buying ads for retail brands at an agency." },
+        { "name": "Karim", "role": "Runs the clients", "why": "Grew up in his family's shop. Three years selling to shop owners." }
+      ],
+      "facts": "Both full time from January 2027. Equal split. $5,000 of our own money in.",
+      "notes": "Maya ran ads at an agency for four years. Karim grew up in a shop and has sold to shop owners for three years. Both of us are full time from January. These founders are made up for the sample."
+    },
+    {
+      "type": "ask",
+      "id": "ask",
+      "amount": "$20,000",
+      "terms": "from one angel, in January 2028. Not a venture round.",
+      "milestones": ["A second account manager from August 2028", "38 clients by December 2028", "57 clients by December 2029"],
+      "source": "Illustrative. Sample model, base case: 06-forecast-valuation/model-summary.json.",
+      "notes": "We are not asking for money today. Watch our first year. If we break even on our own, we will ask one angel for 20,000 dollars in January 2028. Our model values the company at 38,000 to 69,000 dollars, so this is not a venture round. Click to show what it gets us."
+    },
+    {
+      "type": "use-of-funds",
+      "id": "use-of-funds",
+      "headline": "It pays a second account manager for a year.",
+      "total": "$20,000",
+      "items": [
+        { "label": "Second manager, 12 months", "amount": 19451, "display": "$19,451" },
+        { "label": "Reserve", "amount": 549, "display": "$549" }
+      ],
+      "milestone": "57 clients and three account managers by December 2029.",
+      "source": "Illustrative. Sample model, base case: model-summary.json. Pay is $1,500 a month, rising 5% a year, from month 20.",
+      "notes": "An account manager costs 1,500 dollars a month at today's pay and takes months to fill up with clients. The money pays the second one for a year, from August 2028. Click. It gets us to 57 clients by the end of 2029. Thank you."
+    }
+  ]
+}

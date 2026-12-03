@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://pages.stern.nyu.edu/~adamodar/pdfiles/papers/younggrowth.pdf",
+      "title": "Valuing Young, Start-up and Growth Companies: Estimation Issues and Valuation Challenges",
+      "publisher": "Aswath Damodaran, Stern School of Business, New York University",
+      "published": "2009-05",
+      "retrieved": "2026-12-01",
+      "stage": "forecast-valuation",
+      "added_by": "sample"
+    },
+    {
+      "id": "S2",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/psdata.html",
+      "title": "Price to Sales Ratios: revenue multiples by sector, United States, data as of January 2026",
+      "publisher": "Aswath Damodaran, Stern School of Business, New York University",
+      "published": "2026-01",
+      "retrieved": "2026-12-01",
+      "stage": "forecast-valuation",
+      "added_by": "sample"
+    },
+    {
+      "id": "S3",
+      "url": "https://stockanalysis.com/stocks/omc/statistics/",
+      "title": "Omnicom Group Statistics",
+      "publisher": "Stock Analysis",
+      "published": "2026-12-01",
+      "retrieved": "2026-12-01",
+      "stage": "forecast-valuation",
+      "added_by": "sample"
+    },
+    {
+      "id": "S4",
+      "url": "https://stockanalysis.com/stocks/stgw/statistics/",
+      "title": "Stagwell Statistics",
+      "publisher": "Stock Analysis",
+      "published": "2026-12-01",
+      "retrieved": "2026-12-01",
+      "stage": "forecast-valuation",
+      "added_by": "sample"
+    },
+    {
+      "id": "S5",
+      "url": "https://stockanalysis.com/quote/epa/PUB/statistics/",
+      "title": "Publicis Groupe Statistics",
+      "publisher": "Stock Analysis",
+      "published": "2026-12-01",
+      "retrieved": "2026-12-01",
+      "stage": "forecast-valuation",
+      "added_by": "sample"
+    },
+    {
+      "id": "S6",
+      "url": "https://stockanalysis.com/quote/lon/WPP/statistics/",
+      "title": "WPP plc Statistics",
+      "publisher": "Stock Analysis",
+      "published": "2026-12-01",
+      "retrieved": "2026-12-01",
+      "stage": "forecast-valuation",
+      "added_by": "sample"
+    }
+  ]
+}

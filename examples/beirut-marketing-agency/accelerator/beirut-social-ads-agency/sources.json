@@ -1,0 +1,585 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.trade.gov/knowledge-product/lebanon-selling-factors-techniques",
+      "title": "Lebanon Country Commercial Guide: Selling Factors and Techniques",
+      "publisher": "US Department of Commerce, International Trade Administration",
+      "published": "2026-02-23",
+      "retrieved": "2026-12-01",
+      "stage": "intake",
+      "added_by": "scout"
+    },
+    {
+      "id": "S2",
+      "url": "https://general-security.gov.lb/en/posts/287",
+      "title": "A License to broadcast a commercial cinematographic advertising",
+      "publisher": "General Directorate of General Security, Lebanon",
+      "published": null,
+      "retrieved": "2026-12-01",
+      "stage": "intake",
+      "added_by": "scout"
+    },
+    {
+      "id": "S3",
+      "url": "https://investinlebanon.gov.lb/en/doing_business/starting_a_business",
+      "title": "Starting a Business",
+      "publisher": "Investment Development Authority of Lebanon (IDAL)",
+      "published": null,
+      "retrieved": "2026-12-01",
+      "stage": "intake",
+      "added_by": "scout"
+    },
+    {
+      "id": "S4",
+      "url": "https://taxsummaries.pwc.com/lebanon/corporate/other-taxes",
+      "title": "Lebanon, Corporate: Other taxes (last reviewed 1 July 2026)",
+      "publisher": "PwC Worldwide Tax Summaries",
+      "published": "2026-07-01",
+      "retrieved": "2026-12-01",
+      "stage": "intake",
+      "added_by": "scout"
+    },
+    {
+      "id": "S5",
+      "url": "https://taxsummaries.pwc.com/lebanon/corporate/taxes-on-corporate-income",
+      "title": "Lebanon, Corporate: Taxes on corporate income (last reviewed 1 July 2026)",
+      "publisher": "PwC Worldwide Tax Summaries",
+      "published": "2026-07-01",
+      "retrieved": "2026-12-01",
+      "stage": "intake",
+      "added_by": "scout"
+    },
+    {
+      "id": "S6",
+      "url": "https://taxsummaries.pwc.com/lebanon/corporate/other-issues",
+      "title": "Lebanon, Corporate: Other issues (last reviewed 1 July 2026)",
+      "publisher": "PwC Worldwide Tax Summaries",
+      "published": "2026-07-01",
+      "retrieved": "2026-12-01",
+      "stage": "intake",
+      "added_by": "scout"
+    },
+    {
+      "id": "S7",
+      "url": "https://www.trade.gov/country-commercial-guides/lebanon-market-challenges",
+      "title": "Lebanon Country Commercial Guide: Market Challenges",
+      "publisher": "US Department of Commerce, International Trade Administration",
+      "published": "2026-02-23",
+      "retrieved": "2026-12-01",
+      "stage": "intake",
+      "added_by": "scout"
+    },
+    {
+      "id": "S8",
+      "url": "https://trade.gov/country-commercial-guides/lebanon-ecommerce",
+      "title": "Lebanon Country Commercial Guide: eCommerce",
+      "publisher": "US Department of Commerce, International Trade Administration",
+      "published": "2026-02-23",
+      "retrieved": "2026-12-01",
+      "stage": "intake",
+      "added_by": "scout"
+    },
+    {
+      "id": "S9",
+      "url": "https://taxsummaries.pwc.com/lebanon/corporate/significant-developments",
+      "title": "Lebanon, Corporate: Significant developments (last reviewed 1 July 2026)",
+      "publisher": "PwC Worldwide Tax Summaries",
+      "published": "2026-07-01",
+      "retrieved": "2026-12-01",
+      "stage": "intake",
+      "added_by": "scout"
+    },
+    {
+      "id": "S10",
+      "url": "https://www.cas.gov.lb/surveys-censuses/",
+      "title": "Surveys and Censuses",
+      "publisher": "Central Administration of Statistics, Lebanon",
+      "published": null,
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "scout"
+    },
+    {
+      "id": "S11",
+      "url": "https://en.libnanews.com/lebanon-netflix-and-chatgpt-taxed-soon/",
+      "title": "Lebanon: Netflix and ChatGPT taxed soon",
+      "publisher": "Libnanews",
+      "published": "2026-09-02",
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "scout"
+    },
+    {
+      "id": "S12",
+      "url": "https://tradingeconomics.com/lebanon/currency",
+      "title": "Lebanese Pound: USD/LBP exchange rate",
+      "publisher": "Trading Economics",
+      "published": "2026-12-01",
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "scout"
+    },
+    {
+      "id": "S13",
+      "url": "https://techcrunch.com/2022/03/09/how-to-calculate-your-startups-tam-sam-and-som/",
+      "title": "How to calculate your startup's TAM, SAM and SOM",
+      "publisher": "TechCrunch",
+      "published": "2022-03-09",
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "scout"
+    },
+    {
+      "id": "S14",
+      "url": "https://www.sequoiacap.com/article/writing-a-business-plan/",
+      "title": "Writing a Business Plan",
+      "publisher": "Sequoia Capital",
+      "published": null,
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "scout"
+    },
+    {
+      "id": "S15",
+      "url": "https://datareportal.com/reports/digital-2026-lebanon",
+      "title": "Digital 2026: Lebanon",
+      "publisher": "DataReportal (Kepios)",
+      "published": "2025-11-08",
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "market-researcher"
+    },
+    {
+      "id": "S16",
+      "url": "https://hospitalitynewsmag.com/wp-content/uploads/2024/08/Hodema-Market_insight-2024-page_by_page.pdf",
+      "title": "Hodema Market Insight: Beirut F&B Report 2024",
+      "publisher": "Hodema consulting services (file hosted by Hospitality News Middle East)",
+      "published": "2024-07",
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "market-researcher"
+    },
+    {
+      "id": "S17",
+      "url": "https://www.lbcgroup.tv/news/press/693830/lebanons-restaurant-institutions-have-decreased-in-number-since-2019-r/en",
+      "title": "Lebanon's restaurant institutions have decreased in number since 2019",
+      "publisher": "LBCI",
+      "published": "2023-03-24",
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "market-researcher"
+    },
+    {
+      "id": "S18",
+      "url": "https://voxire.pages.dev/blog/digital-marketing-cost-beirut-2026/",
+      "title": "Digital Marketing Cost in Beirut 2026 (blog post)",
+      "publisher": "Voxire",
+      "published": null,
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "market-researcher"
+    },
+    {
+      "id": "S19",
+      "url": "https://voxire.com/",
+      "title": "Web development and digital marketing agency in Lebanon",
+      "publisher": "Voxire",
+      "published": null,
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "market-researcher"
+    },
+    {
+      "id": "S20",
+      "url": "https://creative4all.com/en/services/social-media-marketing-in-lebanon/",
+      "title": "Social Media Agency in Lebanon: Posts & Replies | Creative 4 All",
+      "publisher": "Creative 4 All s.a.r.l.",
+      "published": null,
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "market-researcher"
+    },
+    {
+      "id": "S21",
+      "url": "https://www.nascode.com",
+      "title": "AI Marketing, Web Design & AI Solutions in Lebanon | nascode",
+      "publisher": "Nascode",
+      "published": null,
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "market-researcher"
+    },
+    {
+      "id": "S22",
+      "url": "https://iy.media",
+      "title": "Best Social Media Agencies in Lebanon | IY Media",
+      "publisher": "IY Media",
+      "published": null,
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "market-researcher"
+    },
+    {
+      "id": "S23",
+      "url": "https://clutch.co/profile/iy-media",
+      "title": "IY Media: company profile",
+      "publisher": "Clutch",
+      "published": null,
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "market-researcher"
+    },
+    {
+      "id": "S24",
+      "url": "https://wearemaze.com",
+      "title": "Digital Marketing & Advertising Agency in Lebanon",
+      "publisher": "Maze",
+      "published": null,
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "market-researcher"
+    },
+    {
+      "id": "S25",
+      "url": "https://clutch.co/lb/agencies/social-media-marketing",
+      "title": "Top Social Media Marketing Companies in Lebanon",
+      "publisher": "Clutch",
+      "published": null,
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "market-researcher"
+    },
+    {
+      "id": "S26",
+      "url": "https://clutch.co/lb/agencies/social-media-marketing/facebook",
+      "title": "Top Facebook Advertising Agencies in Lebanon",
+      "publisher": "Clutch",
+      "published": null,
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "market-researcher"
+    },
+    {
+      "id": "S27",
+      "url": "https://clutch.co/profile/almonla-agency",
+      "title": "AlMonla Agency: company profile",
+      "publisher": "Clutch",
+      "published": null,
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "market-researcher"
+    },
+    {
+      "id": "S28",
+      "url": "https://ads.tiktok.com/help/article/budget",
+      "title": "About Budget | TikTok Ads Manager",
+      "publisher": "TikTok for Business",
+      "published": "2026-07",
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "market-researcher"
+    },
+    {
+      "id": "S29",
+      "url": "https://www.facebook.com/business/ads/meta-advantage-plus/creative",
+      "title": "Meta Advantage+ creative: using AI to create ads (page served in Arabic)",
+      "publisher": "Meta for Business",
+      "published": null,
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "market-researcher"
+    },
+    {
+      "id": "S30",
+      "url": "https://olx.com.lb/ad/part-time-social-media-manager-content-creator-ID117130898.html",
+      "title": "Part-Time Social Media Manager / Content Creator (job ad, Hamra, Beirut)",
+      "publisher": "OLX Lebanon",
+      "published": null,
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "market-researcher"
+    },
+    {
+      "id": "S31",
+      "url": "https://www.twine.net/find/social-media-managers/lb/beirut",
+      "title": "Top 15 Freelance Social Media Managers in Beirut, Lebanon | Hire Today",
+      "publisher": "Twine",
+      "published": null,
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "market-researcher"
+    },
+    {
+      "id": "S32",
+      "url": "https://rentechdigital.com/smartscraper/business-report-details/list-of-gyms-in-lebanon",
+      "title": "List of Gyms in Lebanon",
+      "publisher": "Rentech Digital (SmartScraper)",
+      "published": "2026-04-01",
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "market-researcher"
+    },
+    {
+      "id": "S33",
+      "url": "https://llwb.org/wp-content/uploads/2025/07/Priorities-of-Women-Entrepreneurs-Amidst-Lebanons-Post-War-Recovery-Final-Version-cover.pdf",
+      "title": "Priorities of Women Entrepreneurs Amidst Lebanon's Post-War Recovery",
+      "publisher": "Lebanese League for Women in Business (LLWB)",
+      "published": "2025-02-18",
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "market-researcher"
+    },
+    {
+      "id": "S34",
+      "url": "https://voxire.pages.dev/blog/instagram-marketing-lebanon-2026/",
+      "title": "Instagram in Lebanon in 2026 (blog post)",
+      "publisher": "Voxire",
+      "published": null,
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "market-researcher"
+    },
+    {
+      "id": "S35",
+      "url": "https://www.annahar.com/Economy/227619/التجارة-الإلكترونية-في-لبنان-تسويق-منتجات-لا-تنظيم-ولا-ثقة-لدى-الشاري-وسط-منافسة-شرسة",
+      "title": "التّجارة الإلكترونيّة في لبنان: تسويق منتجات لا تنظيم ولا ثقة لدى الشاري وسط منافسة شرسة",
+      "publisher": "Annahar",
+      "published": "2025-06-27",
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "market-researcher"
+    },
+    {
+      "id": "S36",
+      "url": "https://berytech.org/marketing-discussion-in-a-time-of-crisis/",
+      "title": "A Marketing Discussion in a Time of Crisis",
+      "publisher": "Berytech",
+      "published": "2020-03-31",
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "market-researcher"
+    },
+    {
+      "id": "S37",
+      "url": "https://www.capcut.com/pricing",
+      "title": "CapCut pricing page",
+      "publisher": "CapCut",
+      "published": null,
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "market-researcher"
+    },
+    {
+      "id": "S38",
+      "url": "https://www.961souq.com/products/rode-vlogger-kit-universal-filmmaking-kit-for-mobile-phones",
+      "title": "Rode Vlogger Kit - Universal Mobile Filmmaking Kit",
+      "publisher": "961souq.com",
+      "published": null,
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "market-researcher"
+    },
+    {
+      "id": "S39",
+      "url": "https://www.thenationalnews.com/news/mena/2026/10/23/beirut-commuters-switch-to-motorcycle-taxis-as-rising-fuel-prices-push-up-fares/",
+      "title": "Beirut commuters switch to motorcycle taxis as rising fuel prices push up fares",
+      "publisher": "The National",
+      "published": "2026-10-23",
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "market-researcher"
+    },
+    {
+      "id": "S40",
+      "url": "https://scholarhub.balamand.edu.lb/handle/uob/4710?mode=full",
+      "title": "Social media marketing : a case study of small enterprises retailing in the fashion accessories sector in Chekka, Lebanon",
+      "publisher": "University of Balamand (UOB Scholar Hub)",
+      "published": "2017",
+      "retrieved": "2026-12-02",
+      "stage": "market-research",
+      "added_by": "market-researcher"
+    },
+    {
+      "id": "S41",
+      "url": "https://www.bls.gov/bdm/us_age_naics_00_table7.txt",
+      "title": "Table 7. Survival of private sector establishments by opening year",
+      "publisher": "U.S. Bureau of Labor Statistics, Business Employment Dynamics",
+      "published": null,
+      "retrieved": "2026-12-02",
+      "stage": "devils-advocate",
+      "added_by": "scout"
+    },
+    {
+      "id": "S42",
+      "url": "https://www.cbinsights.com/research/report/startup-failure-reasons-top/",
+      "title": "Why Startups Fail: Top 9 Reasons",
+      "publisher": "CB Insights",
+      "published": "2026-03-05",
+      "retrieved": "2026-12-02",
+      "stage": "devils-advocate",
+      "added_by": "scout"
+    },
+    {
+      "id": "S43",
+      "url": "https://www.facebook.com/business/help/1717412048538897",
+      "title": "Give a Partner Access to Business Assets in Your Business Portfolio",
+      "publisher": "Meta Business Help Center",
+      "published": null,
+      "retrieved": "2026-12-02",
+      "stage": "devils-advocate",
+      "added_by": "scout"
+    },
+    {
+      "id": "S44",
+      "url": "https://www.facebook.com/business/help/975570072950669",
+      "title": "About advertising restrictions",
+      "publisher": "Meta Business Help Center",
+      "published": null,
+      "retrieved": "2026-12-02",
+      "stage": "devils-advocate",
+      "added_by": "scout"
+    },
+    {
+      "id": "S45",
+      "url": "https://ads.tiktok.com/help/article/tiktok-advertising-policies-industry-entry",
+      "title": "TikTok Advertising Policies",
+      "publisher": "TikTok for Business",
+      "published": "2025-08",
+      "retrieved": "2026-12-02",
+      "stage": "devils-advocate",
+      "added_by": "scout"
+    },
+    {
+      "id": "S46",
+      "url": "https://datareportal.com/reports/digital-2027-lebanon",
+      "title": "Digital 2027: Lebanon",
+      "publisher": "DataReportal (Kepios)",
+      "published": "2026-11-05",
+      "retrieved": "2026-12-02",
+      "stage": "devils-advocate",
+      "added_by": "scout"
+    },
+    {
+      "id": "S47",
+      "url": "https://www.socialmediaexaminer.com/should-your-agency-say-goodbye-to-social-media/",
+      "title": "Should Your Agency Say Goodbye to Social Media?",
+      "publisher": "Social Media Examiner",
+      "published": "2023-11-22",
+      "retrieved": "2026-12-02",
+      "stage": "devils-advocate",
+      "added_by": "devils-advocate"
+    },
+    {
+      "id": "S48",
+      "url": "https://boomp.net/blog/keep-social-media-clients-happy",
+      "title": "Blog post on keeping social media clients (page address: keep-social-media-clients-happy)",
+      "publisher": "Boomp",
+      "published": "2026-04-08",
+      "retrieved": "2026-12-02",
+      "stage": "devils-advocate",
+      "added_by": "devils-advocate"
+    },
+    {
+      "id": "S49",
+      "url": "https://www.99dollarsocial.com/pricing",
+      "title": "Pricing",
+      "publisher": "99 Dollar Social",
+      "published": null,
+      "retrieved": "2026-12-02",
+      "stage": "devils-advocate",
+      "added_by": "devils-advocate"
+    },
+    {
+      "id": "S50",
+      "url": "https://predis.ai/pricing/",
+      "title": "Pricing",
+      "publisher": "Predis.ai",
+      "published": null,
+      "retrieved": "2026-12-02",
+      "stage": "devils-advocate",
+      "added_by": "devils-advocate"
+    },
+    {
+      "id": "S51",
+      "url": "https://creative4all.com/en/blog/social-media-management-cost-lebanon/",
+      "title": "Social Media Management Cost in Lebanon: Retainers Explained",
+      "publisher": "Creative 4 All s.a.r.l.",
+      "published": "2026-11-23",
+      "retrieved": "2026-12-02",
+      "stage": "devils-advocate",
+      "added_by": "devils-advocate"
+    },
+    {
+      "id": "S52",
+      "url": "https://voxire.pages.dev/blog/social-media-ads-budget-lebanon-2026/",
+      "title": "Social media ads budget in Lebanon 2026 (blog post)",
+      "publisher": "Voxire",
+      "published": null,
+      "retrieved": "2026-12-02",
+      "stage": "devils-advocate",
+      "added_by": "devils-advocate"
+    },
+    {
+      "id": "S53",
+      "url": "https://ads.tiktok.com/help/article/supported-payment-methods",
+      "title": "How to find supported payment methods",
+      "publisher": "TikTok for Business",
+      "published": "2026-07",
+      "retrieved": "2026-12-02",
+      "stage": "devils-advocate",
+      "added_by": "devils-advocate"
+    },
+    {
+      "id": "S54",
+      "url": "https://taxsummaries.pwc.com/lebanon/individual/taxes-on-personal-income",
+      "title": "Lebanon, Individual: Taxes on personal income (last reviewed 1 July 2026)",
+      "publisher": "PwC Worldwide Tax Summaries",
+      "published": "2026-07-01",
+      "retrieved": "2026-12-02",
+      "stage": "devils-advocate",
+      "added_by": "devils-advocate"
+    },
+    {
+      "id": "S55",
+      "url": "https://investinlebanon.gov.lb/en/business_support_unit/faqs/legal_structures_to_establish_a_business",
+      "title": "Legal structures to establish a business (FAQ)",
+      "publisher": "Investment Development Authority of Lebanon (IDAL)",
+      "published": null,
+      "retrieved": "2026-12-02",
+      "stage": "devils-advocate",
+      "added_by": "devils-advocate"
+    },
+    {
+      "id": "S56",
+      "url": "https://paulgraham.com/aord.html",
+      "title": "Default Alive or Default Dead?",
+      "publisher": "Paul Graham",
+      "published": "2015-10",
+      "retrieved": "2026-12-02",
+      "stage": "devils-advocate",
+      "added_by": "devils-advocate"
+    },
+    {
+      "id": "S57",
+      "url": "https://a16z.com/16-startup-metrics/",
+      "title": "16 Startup Metrics",
+      "publisher": "Andreessen Horowitz",
+      "published": "2015-08-21",
+      "retrieved": "2026-12-02",
+      "stage": "devils-advocate",
+      "added_by": "devils-advocate"
+    },
+    {
+      "id": "S58",
+      "url": "https://ads.tiktok.com/help/article/europe-middle-east-and-africa-emea-supported-payment-methods",
+      "title": "Europe, Middle East, and Africa (EMEA) supported payment methods",
+      "publisher": "TikTok for Business",
+      "published": "2025-10",
+      "retrieved": "2026-12-02",
+      "stage": "devils-advocate",
+      "added_by": "devils-advocate"
+    }
+  ]
+}

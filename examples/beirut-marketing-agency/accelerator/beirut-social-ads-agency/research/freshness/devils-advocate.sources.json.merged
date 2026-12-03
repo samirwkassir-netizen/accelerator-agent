@@ -1,0 +1,44 @@
+{
+  "N1": {
+    "url": "https://www.bls.gov/bdm/us_age_naics_00_table7.txt",
+    "title": "Table 7. Survival of private sector establishments by opening year",
+    "publisher": "U.S. Bureau of Labor Statistics, Business Employment Dynamics",
+    "published": null,
+    "retrieved": "2026-12-02"
+  },
+  "N2": {
+    "url": "https://www.cbinsights.com/research/report/startup-failure-reasons-top/",
+    "title": "Why Startups Fail: Top 9 Reasons",
+    "publisher": "CB Insights",
+    "published": "2026-03-05",
+    "retrieved": "2026-12-02"
+  },
+  "N3": {
+    "url": "https://www.facebook.com/business/help/1717412048538897",
+    "title": "Give a Partner Access to Business Assets in Your Business Portfolio",
+    "publisher": "Meta Business Help Center",
+    "published": null,
+    "retrieved": "2026-12-02"
+  },
+  "N4": {
+    "url": "https://www.facebook.com/business/help/975570072950669",
+    "title": "About advertising restrictions",
+    "publisher": "Meta Business Help Center",
+    "published": null,
+    "retrieved": "2026-12-02"
+  },
+  "N5": {
+    "url": "https://ads.tiktok.com/help/article/tiktok-advertising-policies-industry-entry",
+    "title": "TikTok Advertising Policies",
+    "publisher": "TikTok for Business",
+    "published": "2025-08",
+    "retrieved": "2026-12-02"
+  },
+  "N6": {
+    "url": "https://datareportal.com/reports/digital-2027-lebanon",
+    "title": "Digital 2027: Lebanon",
+    "publisher": "DataReportal (Kepios)",
+    "published": "2026-11-05",
+    "retrieved": "2026-12-02"
+  }
+}

@@ -1,0 +1,628 @@
+{
+  "schema_version": 1,
+  "meta": {
+    "company": "Dukkan Ads",
+    "idea_slug": "beirut-marketing-agency",
+    "one_liner": "A two-person agency in Beirut that runs online ads for local small businesses on a monthly retainer.",
+    "business_type": "service",
+    "country": "Lebanon",
+    "currency": "USD",
+    "currency_symbol": "$",
+    "unit_singular": "client",
+    "unit_plural": "clients",
+    "start_month": "2027-01",
+    "prepared": "2026-12-01"
+  },
+  "scenarios": {
+    "bear": {
+      "story": "Sales start two months late, clients are harder to win and leave faster, and the price has to drop. No investor comes in and no account manager is hired."
+    },
+    "base": {
+      "story": "Two new clients a month in year 1, rising to four a month in year 3. One client in twenty leaves each month. A small investment arrives in month 13."
+    },
+    "bull": {
+      "story": "Referrals work: three new clients a month from the start, fewer leave, the price holds at a higher level and the investment arrives early."
+    }
+  },
+  "drivers": {
+    "starting_cash": {
+      "label": "Cash in the bank at the start",
+      "value": 5000,
+      "unit": "currency",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Illustration: the two sample founders put in USD 5,000 of their own savings. In a real run this is basis founder, from intake."
+    },
+    "starting_customers": {
+      "label": "Clients already paying at the start",
+      "value": 0,
+      "unit": "customers",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Illustration: the sample starts before the first client signs."
+    },
+    "launch_month": {
+      "label": "Month the first sales start",
+      "value": {
+        "bear": 3,
+        "base": 1,
+        "bull": 1
+      },
+      "unit": "month_number",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Illustration: a service needs no build time, so sales start in month 1. Bear: paperwork and the first pitch take two extra months."
+    },
+    "new_customers_per_month_y1": {
+      "label": "New clients won each month, year 1",
+      "value": {
+        "bear": 1,
+        "base": 2,
+        "bull": 3
+      },
+      "unit": "customers_per_month",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Illustration: two founders selling part of each week close about one client every two weeks. Bear is half of that."
+    },
+    "new_customers_per_month_y2": {
+      "label": "New clients won each month, year 2",
+      "value": {
+        "bear": 1.5,
+        "base": 3,
+        "bull": 4.5
+      },
+      "unit": "customers_per_month",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Illustration: referrals from year 1 clients add one more sale a month. Bear and bull scale the same way."
+    },
+    "new_customers_per_month_y3": {
+      "label": "New clients won each month, year 3",
+      "value": {
+        "bear": 2,
+        "base": 4,
+        "bull": 6
+      },
+      "unit": "customers_per_month",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Illustration: account managers free the founders to sell more. Bear stays at half of base."
+    },
+    "monthly_churn": {
+      "label": "Share of clients lost each month (churn)",
+      "value": {
+        "bear": 9,
+        "base": 5,
+        "bull": 3
+      },
+      "unit": "percent_per_month",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Illustration: small shops cancel often. Base loses one client in twenty a month, bear close to one in ten."
+    },
+    "price_per_customer": {
+      "label": "Retainer per client per month",
+      "value": {
+        "bear": 250,
+        "base": 300,
+        "bull": 330
+      },
+      "unit": "currency_per_customer_per_month",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Illustration: a monthly retainer of USD 300 for running a small shop's ads. Bear: discounting to win clients."
+    },
+    "annual_price_increase": {
+      "label": "Retainer increase each year",
+      "value": {
+        "bear": 0,
+        "base": 5,
+        "bull": 5
+      },
+      "unit": "percent_per_year",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Illustration: a small yearly rise. Bear: no room to raise prices."
+    },
+    "variable_cost_per_customer": {
+      "label": "Cost to serve one client for a month",
+      "value": {
+        "bear": 70,
+        "base": 60,
+        "bull": 55
+      },
+      "unit": "currency_per_customer_per_month",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Illustration: reporting and design tools plus a few hours of freelance design per client. This is 20 percent of the base retainer."
+    },
+    "cost_of_sales_pct": {
+      "label": "Payment and transfer fees",
+      "value": 5,
+      "unit": "percent_of_revenue",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Illustration: card and bank transfer fees on money collected. A real run cites the payment provider's price list."
+    },
+    "cac": {
+      "label": "Marketing and sales cost to win one new client",
+      "value": {
+        "bear": 250,
+        "base": 150,
+        "bull": 120
+      },
+      "unit": "currency_per_new_customer",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Illustration: own ads, coffee meetings and a free first audit for each new client. Bear: more pitches lost for each one won."
+    },
+    "annual_cost_increase": {
+      "label": "Cost increase each year (serving cost, running costs and pay)",
+      "value": 5,
+      "unit": "percent_per_year",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Illustration: a round figure for yearly price and pay rises. A real run cites current inflation for the country."
+    },
+    "tax_rate": {
+      "label": "Tax on profit",
+      "value": 17,
+      "unit": "percent",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Illustration: a placeholder company tax rate. A real run has the scout confirm the current rate for the country and cite it."
+    },
+    "round_amount": {
+      "label": "Investment the founders plan to raise",
+      "value": 20000,
+      "unit": "currency",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Illustration: a small cheque from one angel, to hire account managers ahead of revenue."
+    },
+    "round_month": {
+      "label": "Month the investment arrives (0 = it does not arrive)",
+      "value": {
+        "bear": 0,
+        "base": 13,
+        "bull": 10
+      },
+      "unit": "month_number",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Illustration: raised on the back of a full year of sales. Bull: early traction brings it forward. Bear: nobody invests."
+    },
+    "debt": {
+      "label": "Loans owed at the start",
+      "value": 0,
+      "unit": "currency",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Illustration: the sample founders have borrowed nothing."
+    }
+  },
+  "running_costs": [
+    {
+      "label": "Software subscriptions",
+      "amount": {
+        "label": "Software subscriptions",
+        "value": 150,
+        "unit": "currency_per_month",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Illustration: ad tools, design software and email for two people."
+      },
+      "start_month": {
+        "label": "Software subscriptions",
+        "value": 1,
+        "unit": "month_number",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Illustration: needed from day one."
+      }
+    },
+    {
+      "label": "Shared office desk",
+      "amount": {
+        "label": "Shared office desk",
+        "value": 250,
+        "unit": "currency_per_month",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Illustration: two desks in a shared office."
+      },
+      "start_month": {
+        "label": "Shared office desk",
+        "value": {
+          "bear": 0,
+          "base": 4,
+          "bull": 2
+        },
+        "unit": "month_number",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Illustration: the founders work from home for three months. Bear: they never rent a desk."
+      }
+    },
+    {
+      "label": "Accountant and legal",
+      "amount": {
+        "label": "Accountant and legal",
+        "value": 100,
+        "unit": "currency_per_month",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Illustration: a part-time bookkeeper."
+      },
+      "start_month": {
+        "label": "Accountant and legal",
+        "value": 1,
+        "unit": "month_number",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Illustration: needed from the first invoice."
+      }
+    },
+    {
+      "label": "Phone, internet and other",
+      "amount": {
+        "label": "Phone, internet and other",
+        "value": 100,
+        "unit": "currency_per_month",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Illustration: two phone plans, internet and small extras."
+      },
+      "start_month": {
+        "label": "Phone, internet and other",
+        "value": 1,
+        "unit": "month_number",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Illustration: needed from day one."
+      }
+    }
+  ],
+  "one_off_costs": [
+    {
+      "label": "Company registration",
+      "amount": {
+        "label": "Company registration",
+        "value": 900,
+        "unit": "currency",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Illustration: a placeholder for registration and lawyer fees. A real run cites the official fee list."
+      },
+      "month": {
+        "label": "Company registration",
+        "value": 1,
+        "unit": "month_number",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Illustration: registered before the first invoice."
+      }
+    },
+    {
+      "label": "Website and brand",
+      "amount": {
+        "label": "Website and brand",
+        "value": 700,
+        "unit": "currency",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Illustration: a simple site and logo, built mostly by the founders."
+      },
+      "month": {
+        "label": "Website and brand",
+        "value": 2,
+        "unit": "month_number",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Illustration: built in the second month."
+      }
+    }
+  ],
+  "team": [
+    {
+      "label": "Founder 1 pay",
+      "monthly_cost": {
+        "label": "Founder 1 pay",
+        "value": 800,
+        "unit": "currency_per_month",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Illustration: a low wage until the company can afford more."
+      },
+      "start_month": {
+        "label": "Founder 1 pay",
+        "value": {
+          "bear": 7,
+          "base": 4,
+          "bull": 4
+        },
+        "unit": "month_number",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Illustration: no pay for the first three months. Bear: six months without pay."
+      }
+    },
+    {
+      "label": "Founder 2 pay",
+      "monthly_cost": {
+        "label": "Founder 2 pay",
+        "value": 800,
+        "unit": "currency_per_month",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Illustration: the same as founder 1."
+      },
+      "start_month": {
+        "label": "Founder 2 pay",
+        "value": {
+          "bear": 7,
+          "base": 4,
+          "bull": 4
+        },
+        "unit": "month_number",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Illustration: the same as founder 1."
+      }
+    },
+    {
+      "label": "Account manager 1",
+      "monthly_cost": {
+        "label": "Account manager 1",
+        "value": 1500,
+        "unit": "currency_per_month",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Illustration: one account manager looks after about 20 clients."
+      },
+      "start_month": {
+        "label": "Account manager 1",
+        "value": {
+          "bear": 0,
+          "base": 10,
+          "bull": 7
+        },
+        "unit": "month_number",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Illustration: hired when the founders have about 16 clients between them. Bear: never hired."
+      }
+    },
+    {
+      "label": "Account manager 2",
+      "monthly_cost": {
+        "label": "Account manager 2",
+        "value": 1500,
+        "unit": "currency_per_month",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Illustration: the same pay as the first."
+      },
+      "start_month": {
+        "label": "Account manager 2",
+        "value": {
+          "bear": 0,
+          "base": 20,
+          "bull": 13
+        },
+        "unit": "month_number",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Illustration: hired when clients pass about 30. Bear: never hired."
+      }
+    },
+    {
+      "label": "Account manager 3",
+      "monthly_cost": {
+        "label": "Account manager 3",
+        "value": 1500,
+        "unit": "currency_per_month",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Illustration: the same pay as the first."
+      },
+      "start_month": {
+        "label": "Account manager 3",
+        "value": {
+          "bear": 0,
+          "base": 30,
+          "bull": 19
+        },
+        "unit": "month_number",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Illustration: hired when clients pass about 50. Bear: never hired."
+      }
+    },
+    {
+      "label": "Account manager 4",
+      "monthly_cost": {
+        "label": "Account manager 4",
+        "value": 1500,
+        "unit": "currency_per_month",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Illustration: the same pay as the first."
+      },
+      "start_month": {
+        "label": "Account manager 4",
+        "value": {
+          "bear": 0,
+          "base": 0,
+          "bull": 27
+        },
+        "unit": "month_number",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Illustration: only the bull case has enough clients to need a fourth."
+      }
+    }
+  ],
+  "valuation": {
+    "discount_rate": {
+      "label": "Discount rate: the yearly return an investor needs for early-stage risk",
+      "value": 50,
+      "unit": "percent_per_year",
+      "basis": "source",
+      "source_id": "S1",
+      "why": "Bottom of the 50 to 70 percent target return range for start-up stage companies in Table 2 of the source."
+    },
+    "terminal_growth": {
+      "label": "Growth for ever after year 5 (terminal growth)",
+      "value": 3,
+      "unit": "percent_per_year",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Illustration: kept low, because no company grows faster than the economy for ever."
+    },
+    "revenue_growth_y4": {
+      "label": "Revenue growth in year 4",
+      "value": {
+        "bear": 5,
+        "base": 25,
+        "bull": 35
+      },
+      "unit": "percent_per_year",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Illustration: growth slows from the year 3 pace as the local market fills up."
+    },
+    "revenue_growth_y5": {
+      "label": "Revenue growth in year 5",
+      "value": {
+        "bear": 5,
+        "base": 15,
+        "bull": 25
+      },
+      "unit": "percent_per_year",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Illustration: slower again than year 4."
+    },
+    "sensitivity_step_rate": {
+      "label": "Sensitivity table: step for the discount rate",
+      "value": 10,
+      "unit": "percentage_points",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Shows the DCF at 30, 40, 50, 60 and 70 percent, which covers the published start-up range."
+    },
+    "sensitivity_step_growth": {
+      "label": "Sensitivity table: step for terminal growth",
+      "value": 1,
+      "unit": "percentage_points",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Shows the DCF at 2, 3 and 4 percent growth."
+    },
+    "exit_year": {
+      "label": "Year the investor expects to sell (exit year, 1 to 5)",
+      "value": 5,
+      "unit": "year_number",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Illustration: five years is the horizon in the worked example of the VC method in the reference note."
+    },
+    "exit_revenue_multiple": {
+      "label": "Company value at exit as a multiple of that year's revenue",
+      "value": 0.85,
+      "unit": "multiple",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Illustration: the median of the five comparables, 1.41, less the same 40 percent discount used on the Comparables sheet."
+    },
+    "target_return_multiple": {
+      "label": "Return the investor needs, as a multiple of their money",
+      "value": 7.6,
+      "unit": "multiple",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Illustration: 50 percent a year for five years is 1.5 x 1.5 x 1.5 x 1.5 x 1.5 = 7.6 times, the same return the DCF uses."
+    },
+    "future_dilution": {
+      "label": "Share of the company sold in later rounds before exit",
+      "value": 20,
+      "unit": "percent",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Illustration: one more small round before the exit. A real run cites current data on round sizes."
+    },
+    "comps_revenue_year": {
+      "label": "Forecast year the comparables multiple is applied to",
+      "value": 1,
+      "unit": "year_number",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Multiples of listed companies are usually quoted on the last or next 12 months of revenue, so year 1 is used."
+    },
+    "comps_discount": {
+      "label": "Discount for being small and private",
+      "value": 40,
+      "unit": "percent",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Illustration: the comparables are global listed groups. A two-person agency is riskier and its shares cannot be sold easily."
+    },
+    "min_comparables": {
+      "label": "Fewest comparables needed to show the method",
+      "value": 3,
+      "unit": "count",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "With one or two companies the middle value means little."
+    }
+  },
+  "comparables": [
+    {
+      "name": "Omnicom Group (OMC)",
+      "kind": "listed_company",
+      "metric": "ev_to_revenue",
+      "multiple": 1.31,
+      "as_of": "2026-12-01",
+      "source_id": "S3",
+      "note": "Global agency group. Far larger and listed, so it shows what the market pays for mature agency revenue."
+    },
+    {
+      "name": "Stagwell (STGW)",
+      "kind": "listed_company",
+      "metric": "ev_to_revenue",
+      "multiple": 1.41,
+      "as_of": "2026-12-01",
+      "source_id": "S4",
+      "note": "Smaller listed agency network, with a digital focus. Still thousands of times larger."
+    },
+    {
+      "name": "Publicis Groupe (EPA:PUB)",
+      "kind": "listed_company",
+      "metric": "ev_to_revenue",
+      "multiple": 1.62,
+      "as_of": "2026-12-01",
+      "source_id": "S5",
+      "note": "Global agency group listed in Paris. Same limits as Omnicom."
+    },
+    {
+      "name": "WPP (LON:WPP)",
+      "kind": "listed_company",
+      "metric": "ev_to_revenue",
+      "multiple": 0.7,
+      "as_of": "2026-12-01",
+      "source_id": "S6",
+      "note": "Global agency group listed in London. The lowest of the set."
+    },
+    {
+      "name": "US advertising sector, 52 listed companies",
+      "kind": "sector_average",
+      "metric": "ev_to_revenue",
+      "multiple": 2.12,
+      "as_of": "2026-01",
+      "source_id": "S2",
+      "note": "Sector-wide figure from January 2026. Includes ad technology companies, which trade higher than agencies."
+    }
+  ]
+}

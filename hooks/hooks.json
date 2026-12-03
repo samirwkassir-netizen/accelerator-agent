@@ -1,0 +1,24 @@
+{
+  "description": "After a Write or Edit to a project's state.json or sources.json, checks the file against the schema and tells Claude what is wrong. It never blocks or changes a tool call.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "if": "Write(**/accelerator/*/*.json)",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/state.py\" hook",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "if": "Edit(**/accelerator/*/*.json)",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/state.py\" hook",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

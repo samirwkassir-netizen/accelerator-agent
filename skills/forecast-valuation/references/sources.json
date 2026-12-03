@@ -1,0 +1,351 @@
+{
+  "about": "Dated snapshot behind references/valuation-methods.md. Every page here was opened on the retrieved date and each figure was read on the page. This file is a fallback: the scout's fresh search always wins. Ids R1 to R13 are local to this note. In a founder's project the same pages are added to the project's sources.json and cited by their S ids.",
+  "last_checked": "2026-12-01",
+  "sources": [
+    {
+      "id": "R1",
+      "publisher": "Harvard Business School (William A. Sahlman and Daniel R. Scherlis)",
+      "title": "A Method For Valuing High-Risk, Long-Term Investments: The \"Venture Capital Method\" (Background Note 288-006)",
+      "url": "https://www.hbs.edu/faculty/Pages/item.aspx?num=6515",
+      "published": "1987-07 (revised 2009-10)",
+      "retrieved": "2026-12-01",
+      "status": "read",
+      "note": "Public catalogue page with the abstract. The note itself is paid and was not read.",
+      "facts": [
+        {
+          "value": "five years",
+          "what": "example horizon for the future value, in the abstract"
+        },
+        {
+          "value": "50%",
+          "what": "example discount rate, in the abstract"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "publisher": "Aswath Damodaran, Stern School of Business, New York University",
+      "title": "Valuing Young, Start-up and Growth Companies: Estimation Issues and Valuation Challenges",
+      "url": "https://pages.stern.nyu.edu/~adamodar/pdfiles/papers/younggrowth.pdf",
+      "published": "2009-05",
+      "retrieved": "2026-12-01",
+      "status": "read",
+      "facts": [
+        {
+          "value": "50-70%",
+          "what": "venture capital target rate of return, start-up stage (Table 2)"
+        },
+        {
+          "value": "40-60%",
+          "what": "target rate of return, first stage (Table 2)"
+        },
+        {
+          "value": "35-50%",
+          "what": "target rate of return, second stage (Table 2)"
+        },
+        {
+          "value": "25-35%",
+          "what": "target rate of return, bridge / IPO (Table 2)"
+        },
+        {
+          "value": "21.40%",
+          "what": "return earned by early/seed venture funds over 20 years, measured in 2007 (Table 3)"
+        },
+        {
+          "value": "90%, 100% or more",
+          "what": "share of a young company's current value that the terminal value can account for"
+        },
+        {
+          "value": "10%",
+          "what": "illiquidity discount used in the paper's Secure Mail example"
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "publisher": "Aswath Damodaran, Stern School of Business, New York University",
+      "title": "Price to Sales Ratios (revenue multiples by sector, US)",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/psdata.html",
+      "published": "2026-01",
+      "retrieved": "2026-12-01",
+      "status": "read",
+      "facts": [
+        {
+          "value": "2.12",
+          "what": "EV/Sales, Advertising, 52 firms, data as of January 2026"
+        },
+        {
+          "value": "1.64",
+          "what": "Price/Sales, Advertising, data as of January 2026"
+        },
+        {
+          "value": "3.97",
+          "what": "EV/Sales, total market, 5,994 firms, data as of January 2026"
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "publisher": "Aswath Damodaran, Stern School of Business, New York University",
+      "title": "Cost of Equity and Capital (US)",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/wacc.html",
+      "published": "2026-01",
+      "retrieved": "2026-12-01",
+      "status": "read",
+      "facts": [
+        {
+          "value": "7.81%",
+          "what": "cost of capital, Advertising, 52 firms, data as of January 2026"
+        },
+        {
+          "value": "6.96%",
+          "what": "cost of capital, total market, 5,994 firms, data as of January 2026"
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "publisher": "MIT OpenCourseWare (Antoinette Schoar, MIT Sloan)",
+      "title": "15.431 Entrepreneurial Finance, Spring 2011, lecture 1: New Venture Valuation",
+      "url": "https://ocw.mit.edu/courses/15-431-entrepreneurial-finance-spring-2011/4a2e49e2bb9d4dbfe0bb7b89cccb1016_MIT15_431S11_lec01.pdf",
+      "published": "2011",
+      "retrieved": "2026-12-01",
+      "status": "read",
+      "facts": [
+        {
+          "value": "$13.2M",
+          "what": "post-money value of a company worth $100M in five years at a 50% discount rate"
+        },
+        {
+          "value": "$8.2M",
+          "what": "pre-money value in the same example, after a $5M investment"
+        },
+        {
+          "value": "38.0%",
+          "what": "stake the investor asks for in the same example"
+        },
+        {
+          "value": "40.7%",
+          "what": "stake the first investor must start with to hold 38% after a second round"
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "publisher": "Ewing Marion Kauffman Foundation, entrepreneurship.org (William H. Payne)",
+      "title": "Valuation of Pre-revenue Companies: The Venture Capital Method",
+      "url": "https://www.entrepreneurship.org/articles/2007/07/valuation-of-prerevenue-companies-the-venture-capital-method",
+      "published": "2007-07-01",
+      "retrieved": "2026-12-01",
+      "status": "read",
+      "facts": [
+        {
+          "value": "$2 million",
+          "what": "post-money value for a $60 million terminal value and a 30x target return"
+        },
+        {
+          "value": "$1.5 million",
+          "what": "pre-money value in the same example with $0.5 million invested"
+        },
+        {
+          "value": "3x to 5x",
+          "what": "how much later dilution can reduce the return, as cited by Payne"
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "publisher": "PitchBook and National Venture Capital Association",
+      "title": "Q3 2026 PitchBook-NVCA Venture Monitor",
+      "url": "https://nvca.org/wp-content/uploads/2026/10/Q3-2026-PitchBook-NVCA-Venture-Monitor.pdf",
+      "published": "2026-10",
+      "retrieved": "2026-12-01",
+      "status": "read",
+      "note": "Chart labels on the median valuation and deal value page, data as of 2026-09-30. The 2025 and 2026 assignment of the seed figures was confirmed on a second page that cites the report: https://www.saastr.com/a-record-8625-startups-raised-their-first-venture-round-this-year-smaller-vcs-now-have-to-find-founders-before-they-found-anything/",
+      "facts": [
+        {
+          "value": "$18.3M",
+          "what": "median US seed pre-money valuation, 2026 to 30 September"
+        },
+        {
+          "value": "$16.0M",
+          "what": "median US seed pre-money valuation, 2025"
+        },
+        {
+          "value": "$3.0M",
+          "what": "median US seed deal value, 2026 to 30 September"
+        },
+        {
+          "value": "$3.4M",
+          "what": "median US seed deal value, 2025"
+        },
+        {
+          "value": "$60.3M",
+          "what": "median US Series A pre-money valuation, 2026 to 30 September"
+        },
+        {
+          "value": "$48.1M",
+          "what": "median US Series A pre-money valuation, 2025"
+        },
+        {
+          "value": "$17.4M",
+          "what": "median US Series A deal value, 2026 to 30 September"
+        },
+        {
+          "value": "$13.7M",
+          "what": "median US Series A deal value, 2025"
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "publisher": "Corporate Finance Institute",
+      "title": "Discounted Cash Flow DCF Formula",
+      "url": "https://corporatefinanceinstitute.com/resources/valuation/dcf-formula-guide/",
+      "published": "2019-01-02",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "R9",
+      "publisher": "Corporate Finance Institute",
+      "title": "DCF Terminal Value Formula",
+      "url": "https://corporatefinanceinstitute.com/resources/financial-modeling/dcf-terminal-value-formula/",
+      "published": "2020-03-31",
+      "retrieved": "2026-12-01",
+      "status": "read",
+      "facts": [
+        {
+          "value": "TV = (FCFn x (1 + g)) / (WACC - g)",
+          "what": "perpetual growth terminal value formula"
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "publisher": "US Bureau of Labor Statistics",
+      "title": "Business Employment Dynamics, Table 7: Survival of private sector establishments by opening year",
+      "url": "https://www.bls.gov/bdm/us_age_naics_00_table7.txt",
+      "published": "2026",
+      "retrieved": "2026-12-01",
+      "status": "read",
+      "facts": [
+        {
+          "value": "78.9",
+          "what": "percent of establishments opened in the year ended March 2025 that survived to March 2026 (770,720 of 976,437)"
+        },
+        {
+          "value": "47.2",
+          "what": "percent of establishments opened in the year ended March 2021 that survived to March 2026 (396,316 of 839,297)"
+        },
+        {
+          "value": "34.2",
+          "what": "percent of establishments opened in the year ended March 2016 that survived to March 2026"
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "publisher": "Angel Capital Association (Bill Payne, Frontier Angels)",
+      "title": "Scorecard Valuation Methodology (Rev 2019): Establishing the Valuation of Pre-revenue, Start-up Companies",
+      "url": "https://angelcapitalassociation.org/blog/blog-scorecard-valuation-methodology-rev-2019-establishing-the-valuation-of-pre-revenue-start-up-companies/",
+      "published": "2019-10-21",
+      "retrieved": "2026-12-01",
+      "status": "read",
+      "facts": [
+        {
+          "value": "0-30%",
+          "what": "weight, strength of the management team"
+        },
+        {
+          "value": "0-25%",
+          "what": "weight, size of the opportunity"
+        },
+        {
+          "value": "0-15%",
+          "what": "weight, product/technology"
+        },
+        {
+          "value": "0-10%",
+          "what": "weight, competitive environment"
+        },
+        {
+          "value": "0-10%",
+          "what": "weight, marketing/sales channels/partnerships"
+        },
+        {
+          "value": "0-5%",
+          "what": "weight, need for additional investment"
+        },
+        {
+          "value": "0-5%",
+          "what": "weight, other"
+        },
+        {
+          "value": "1.155",
+          "what": "sum of factors in Payne's example"
+        },
+        {
+          "value": "$4.5 million",
+          "what": "median pre-money valuation used in Payne's example"
+        },
+        {
+          "value": "just over $5.2 million",
+          "what": "result of Payne's example"
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "publisher": "Dave Berkus (berkus.com)",
+      "title": "The Berkus Method: Valuing an Early Stage Investment",
+      "url": "https://berkus.com/the-berkus-method-valuing-an-early-stage-investment/",
+      "published": "2012-03-25",
+      "retrieved": "2026-12-01",
+      "status": "read",
+      "facts": [
+        {
+          "value": "$1/2 million",
+          "what": "maximum added for each of the five elements"
+        },
+        {
+          "value": "$2 million",
+          "what": "cap on a pre-revenue valuation"
+        },
+        {
+          "value": "$2.5 million",
+          "what": "cap on a post-rollout valuation"
+        }
+      ]
+    },
+    {
+      "id": "R13",
+      "publisher": "Dave Berkus (berkus.com)",
+      "title": "After 20 years: Updating the Berkus Method of valuation",
+      "url": "https://berkus.com/25-years-updating-the-berkus-valuation-method/",
+      "published": "2016-11-04",
+      "retrieved": "2026-12-01",
+      "status": "read",
+      "facts": [
+        {
+          "value": "$1.5 million",
+          "what": "example maximum per element for a big data start-up in Silicon Valley"
+        },
+        {
+          "value": "$500,000",
+          "what": "example maximum per element for the same start-up in Nebraska"
+        }
+      ]
+    },
+    {
+      "id": "X1",
+      "publisher": "Carta",
+      "title": "State of Private Markets and State of Pre-Seed (2026)",
+      "url": "https://carta.com/data/",
+      "published": null,
+      "retrieved": "2026-12-01",
+      "status": "blocked",
+      "note": "Refused automated readers. Nothing from Carta is used."
+    }
+  ]
+}

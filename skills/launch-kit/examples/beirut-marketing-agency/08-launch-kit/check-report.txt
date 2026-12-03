@@ -1,0 +1,4 @@
+Check report, 2026-12-02
+Command: check_kit.py check 08-launch-kit --type service --hours-per-week 50 --sources sources.json
+0 error(s), 0 warning(s)
+Viewed in a browser at 1440 px and 390 px wide.

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "company": "Test Company",
+  "tagline": "A test deck that shows every slide type once.",
+  "accent": "#1f4e5f",
+  "illustrative": "Test deck. Every figure is made up.",
+  "slides": [
+    { "type": "title", "kicker": "Test deck", "presenter": "The test founders", "date": "December 2026", "image": "placeholder.png", "alt": "A plain warm gradient used as a placeholder picture.", "notes": "Title with a picture on the right." },
+    { "type": "agenda", "kicker": "The plan", "items": ["The problem", "What we built", "The numbers", "The ask"], "step_through": true, "notes": "Agenda that steps through its items." },
+    { "type": "strike-list", "kicker": "What shops do today", "items": ["Boost a post and hope", "Pay an agency too much", "Hire a freelancer who leaves"], "after": "None of these *measures* anything.", "notes": "Strike each one, then the line under it appears." },
+    { "type": "problem", "headline": "A problem with one point only.", "points": ["One single point, with a longer sentence to see how it wraps."], "notes": "One point." },
+    { "type": "solution", "headline": "A solution with titles and detail.", "points": [{ "title": "First step here.", "text": "A short line of detail under the step." }, { "title": "Second step here.", "text": "Another short line of detail." }], "notes": "Two points with detail." },
+    { "type": "stat", "kicker": "Before and after", "headline": "A number that rolls from one value to another.", "from": "$0,900", "value": "$4,200", "label": "average monthly sales from ads, before and after", "source": "Made-up test figure.", "notes": "Click to roll the number." },
+    { "type": "bars", "headline": "Our clients earn more per dollar of ads.", "rows": [{ "label": "Boosted posts", "value": 1.2, "display": "$1.20" }, { "label": "Freelancer", "value": 2.1, "display": "$2.10" }, { "label": "Test Company", "value": 4.3, "display": "$4.30", "accent": true }], "source": "Made-up test figures.", "notes": "Three bars, one per click." },
+    { "type": "line-chart", "kicker": "Three scenarios", "headline": "Even the bear case reaches $100,000 by 2028.", "y_prefix": "$", "x": ["2026", "2027", "2028", "2029"], "series": [{ "name": "Actual", "values": [20000, 60000, null, null] }, { "name": "Base", "values": [null, 60000, 180000, 320000], "forecast": true }, { "name": "Bear", "values": [null, 60000, 100000, 150000], "forecast": true }], "source": "Made-up test figures.", "notes": "Actual, then two forecast lines." },
+    { "type": "bar-chart", "headline": "Eight bars to test a crowded chart.", "bars": [{ "label": "Q1", "value": 3 }, { "label": "Q2", "value": 5 }, { "label": "Q3", "value": 8 }, { "label": "Q4", "value": 13 }, { "label": "Q1", "value": 21, "forecast": true }, { "label": "Q2", "value": 34, "forecast": true }, { "label": "Q3", "value": 55, "forecast": true }, { "label": "Q4", "value": 89, "forecast": true }], "source": "Made-up test figures.", "notes": "Eight bars." },
+    { "type": "timeline", "kicker": "Milestones", "headline": "What happens next.", "items": [{ "label": "Jun 2026", "kicker": "Done", "title": "First paying client" }, { "label": "Jan 2027", "kicker": "Next", "title": "Second account manager", "text": "Hired from the first cheque." }, { "label": "Dec 2027", "kicker": "Then", "title": "Break-even" }, { "label": "2028", "kicker": "After", "title": "A second city" }], "notes": "Four cards on a line." },
+    { "type": "use-of-funds", "headline": "Use of funds, as bars.", "total": "$90,000", "style": "bars", "items": [{ "label": "People", "amount": 50000, "display": "$50,000" }, { "label": "Tools", "amount": 25000, "display": "$25,000" }, { "label": "Reserve", "amount": 15000, "display": "$15,000" }], "milestone": "Break-even in 14 months.", "source": "Made-up test figures.", "notes": "Bars style." },
+    { "type": "image", "kicker": "Product", "headline": "A founder picture in a soft card.", "src": "placeholder.png", "alt": "A plain warm gradient used as a placeholder picture.", "caption": "Placeholder picture made by the test script.", "notes": "Image slide." },
+    { "type": "team", "members": [{ "name": "Person One", "role": "Chief executive", "why": "Short reason one." }, { "name": "Person Two", "role": "Technology", "why": "Short reason two.", "image": "placeholder.png", "alt": "Placeholder" }, { "name": "Person Three", "role": "Sales", "why": "Short reason three." }, { "name": "Person Four", "role": "Operations", "why": "Short reason four." }], "notes": "Four people." },
+    { "type": "closing", "line": "The ads that small shops can *measure*.", "contact": "hello@example.com", "ask": "Raising $90,000", "notes": "Closing slide." }
+  ]
+}

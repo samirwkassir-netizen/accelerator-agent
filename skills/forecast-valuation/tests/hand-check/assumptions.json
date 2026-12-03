@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "meta": {
+    "company": "Hand check",
+    "one_liner": "Ten customers at 100 a month, checked on paper.",
+    "currency": "USD",
+    "unit_singular": "customer",
+    "unit_plural": "customers",
+    "start_month": "2027-01",
+    "prepared": "2026-12-01"
+  },
+  "scenarios": {
+    "bear": {
+      "story": "The same inputs in all three cases, so each case gives one answer."
+    },
+    "base": {
+      "story": "The same inputs in all three cases, so each case gives one answer."
+    },
+    "bull": {
+      "story": "The same inputs in all three cases, so each case gives one answer."
+    }
+  },
+  "drivers": {
+    "starting_cash": {
+      "value": 1000,
+      "unit": "currency",
+      "label": "Cash in the bank at the start",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "starting_customers": {
+      "value": 10,
+      "unit": "customers",
+      "label": "{Units} already paying at the start",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "launch_month": {
+      "value": 1,
+      "unit": "month_number",
+      "label": "Month the first sales start",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "new_customers_per_month_y1": {
+      "value": 0,
+      "unit": "customers_per_month",
+      "label": "New {units} won each month, year 1",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "new_customers_per_month_y2": {
+      "value": 0,
+      "unit": "customers_per_month",
+      "label": "New {units} won each month, year 2",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "new_customers_per_month_y3": {
+      "value": 0,
+      "unit": "customers_per_month",
+      "label": "New {units} won each month, year 3",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "monthly_churn": {
+      "value": 0,
+      "unit": "percent_per_month",
+      "label": "Share of {units} lost each month (churn)",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "price_per_customer": {
+      "value": 100,
+      "unit": "currency_per_customer_per_month",
+      "label": "Price per {unit} per month",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "annual_price_increase": {
+      "value": 0,
+      "unit": "percent_per_year",
+      "label": "Price increase each year",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "variable_cost_per_customer": {
+      "value": 20,
+      "unit": "currency_per_customer_per_month",
+      "label": "Cost to serve one {unit} for a month",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "cost_of_sales_pct": {
+      "value": 0,
+      "unit": "percent_of_revenue",
+      "label": "Fees and other costs that scale with revenue",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "cac": {
+      "value": 0,
+      "unit": "currency_per_new_customer",
+      "label": "Marketing and sales cost to win one new {unit}",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "annual_cost_increase": {
+      "value": 0,
+      "unit": "percent_per_year",
+      "label": "Cost increase each year (serving cost, running costs and pay)",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "tax_rate": {
+      "value": 20,
+      "unit": "percent",
+      "label": "Tax on profit",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "round_amount": {
+      "value": 1500,
+      "unit": "currency",
+      "label": "Investment you plan to raise in this round",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "round_month": {
+      "value": 0,
+      "unit": "month_number",
+      "label": "Month the investment arrives (0 = it does not arrive)",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "debt": {
+      "value": 0,
+      "unit": "currency",
+      "label": "Loans owed at the start",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    }
+  },
+  "valuation": {
+    "discount_rate": {
+      "value": 25,
+      "unit": "percent_per_year",
+      "label": "Discount rate: the yearly return an investor needs for early-stage risk",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "terminal_growth": {
+      "value": 0,
+      "unit": "percent_per_year",
+      "label": "Growth for ever after year 5 (terminal growth)",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "revenue_growth_y4": {
+      "value": 0,
+      "unit": "percent_per_year",
+      "label": "Revenue growth in year 4",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "revenue_growth_y5": {
+      "value": 0,
+      "unit": "percent_per_year",
+      "label": "Revenue growth in year 5",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "sensitivity_step_rate": {
+      "value": 5,
+      "unit": "percentage_points",
+      "label": "Sensitivity table: step for the discount rate",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "sensitivity_step_growth": {
+      "value": 1,
+      "unit": "percentage_points",
+      "label": "Sensitivity table: step for terminal growth",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "exit_year": {
+      "value": 5,
+      "unit": "year_number",
+      "label": "Year the investor expects to sell (exit year, 1 to 5)",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "exit_revenue_multiple": {
+      "value": 2,
+      "unit": "multiple",
+      "label": "Company value at exit as a multiple of that year's revenue",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "target_return_multiple": {
+      "value": 4,
+      "unit": "multiple",
+      "label": "Return the investor needs, as a multiple of their money",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "future_dilution": {
+      "value": 25,
+      "unit": "percent",
+      "label": "Share of the company sold in later rounds before exit",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "comps_revenue_year": {
+      "value": 1,
+      "unit": "year_number",
+      "label": "Forecast year the comparables multiple is applied to",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "comps_discount": {
+      "value": 50,
+      "unit": "percent",
+      "label": "Discount for being small and private",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    },
+    "min_comparables": {
+      "value": 3,
+      "unit": "count",
+      "label": "Fewest comparables needed to show the method",
+      "basis": "agent_assumption",
+      "source_id": null,
+      "why": "Round number chosen so the case can be checked by hand."
+    }
+  },
+  "running_costs": [
+    {
+      "label": "Rent",
+      "amount": {
+        "value": 300,
+        "unit": "currency_per_month",
+        "label": "Rent",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Round number chosen so the case can be checked by hand."
+      },
+      "start_month": {
+        "value": 1,
+        "unit": "month_number",
+        "label": "Rent",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Round number chosen so the case can be checked by hand."
+      }
+    }
+  ],
+  "one_off_costs": [
+    {
+      "label": "Set-up",
+      "amount": {
+        "value": 2000,
+        "unit": "currency",
+        "label": "Set-up",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Round number chosen so the case can be checked by hand."
+      },
+      "month": {
+        "value": 1,
+        "unit": "month_number",
+        "label": "Set-up",
+        "basis": "agent_assumption",
+        "source_id": null,
+        "why": "Round number chosen so the case can be checked by hand."
+      }
+    }
+  ],
+  "team": [],
+  "comparables": [
+    {
+      "name": "Comparable A",
+      "kind": "listed_company",
+      "metric": "ev_to_revenue",
+      "multiple": 1.0,
+      "as_of": "2026-12-01",
+      "source_id": "S1",
+      "note": "Test value."
+    },
+    {
+      "name": "Comparable B",
+      "kind": "listed_company",
+      "metric": "ev_to_revenue",
+      "multiple": 2.0,
+      "as_of": "2026-12-01",
+      "source_id": "S1",
+      "note": "Test value."
+    },
+    {
+      "name": "Comparable C",
+      "kind": "listed_company",
+      "metric": "ev_to_revenue",
+      "multiple": 4.0,
+      "as_of": "2026-12-01",
+      "source_id": "S1",
+      "note": "Test value."
+    }
+  ]
+}

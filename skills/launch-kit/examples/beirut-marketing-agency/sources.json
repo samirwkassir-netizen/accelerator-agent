@@ -1,0 +1,433 @@
+{
+  "about": "Sources ledger for the illustrative sample. In a real run this file sits at the top of the founder's project folder and holds the sources of every stage. Here it holds only what the launch kit cites. The pages are real and were read on the retrieved date. status: read = body read; title-only or blocked = could not be read, listed so the kit can say so, never used as a fact.",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://about.instagram.com/blog/announcements/instagram-ranking-explained",
+      "title": "Instagram Ranking Explained",
+      "publisher": "Instagram (Adam Mosseri)",
+      "published": "2023-05-31",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S2",
+      "url": "https://creators.instagram.com/blog/helping-creators-of-all-sizes-break-through",
+      "title": "Improving how reels are ranked and recommended (page: Helping creators of all sizes break through)",
+      "publisher": "Instagram for Creators",
+      "published": "2025-02-26",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S3",
+      "url": "https://creators.instagram.com/recommendations-and-originality",
+      "title": "Helping Creators Find New Audiences",
+      "publisher": "Instagram for Creators",
+      "published": "2024-04-30",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S4",
+      "url": "https://creators.instagram.com/blog/rewarding-original-creators-on-instagram",
+      "title": "Rewarding original creators on Instagram",
+      "publisher": "Instagram for Creators",
+      "published": "2026-04-30",
+      "retrieved": "2026-12-01",
+      "status": "read",
+      "note": "Served in Arabic to a reader in Lebanon; title translated."
+    },
+    {
+      "id": "S5",
+      "url": "https://creators.instagram.com/blog/the-latest-with-instagram",
+      "title": "Finding success on reels in 2025",
+      "publisher": "Instagram for Creators",
+      "published": "2025-01-21",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S6",
+      "url": "https://creators.instagram.com/blog/instagram-recommendations-eligibility-tips-creators",
+      "title": "Recommendations on Instagram: What Creators Need to Know",
+      "publisher": "Instagram for Creators",
+      "published": "2022-08-30 (updated 2023-04-25)",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S7",
+      "url": "https://creators.instagram.com/faq",
+      "title": "Instagram for Creators: Frequently Asked Questions",
+      "publisher": "Instagram for Creators",
+      "published": "not shown (footer: 2026 Meta)",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S8",
+      "url": "https://newsroom.tiktok.com/en-us/how-tiktok-recommends-videos-for-you",
+      "title": "How TikTok recommends videos #ForYou",
+      "publisher": "TikTok Newsroom",
+      "published": "2020-06-18",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S9",
+      "url": "https://www.tiktok.com/transparency/en/recommendation-system/",
+      "title": "Introduction to the TikTok recommendation system",
+      "publisher": "TikTok Transparency Center",
+      "published": "not shown (footer: 2025 TikTok)",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S10",
+      "url": "https://www.tiktok.com/creator-academy/article/guidelines-recommendation-system-intro",
+      "title": "Understanding the Recommendation System",
+      "publisher": "TikTok Creator Academy",
+      "published": "2026-09-26 (page metadata)",
+      "retrieved": "2026-12-01",
+      "status": "read",
+      "note": "The article text is inside the page's data, not the visible HTML. A plain fetch shows only the menu."
+    },
+    {
+      "id": "S11",
+      "url": "https://www.tiktok.com/creator-academy/article/Creating-high-quality-videos-on-TikTok",
+      "title": "Creating high-quality videos on TikTok",
+      "publisher": "TikTok Creator Academy",
+      "published": "2026-08-18 (page metadata)",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S12",
+      "url": "https://ads.tiktok.com/help/article/budget",
+      "title": "About Budget",
+      "publisher": "TikTok Ads Manager help",
+      "published": "last updated July 2026",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S13",
+      "url": "https://ads.tiktok.com/business/en-US/blog/common-questions-promote-feature",
+      "title": "3 common questions about TikTok's Promote feature",
+      "publisher": "TikTok For Business blog",
+      "published": "2022-06-21",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S14",
+      "url": "https://ads.tiktok.com/help/article/tiktok-ads-policy-misleading-and-false-content",
+      "title": "Misleading and false content",
+      "publisher": "TikTok Advertising Policies",
+      "published": "last updated November 2026",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S15",
+      "url": "https://ads.tiktok.com/help/article/tiktok-ads-policy-ad-format-and-functionality",
+      "title": "Ad Format and Functionality",
+      "publisher": "TikTok Advertising Policies",
+      "published": "last updated April 2026",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S16",
+      "url": "https://transparency.meta.com/policies/ad-standards/",
+      "title": "Introduction to the Advertising Standards",
+      "publisher": "Meta Transparency Center",
+      "published": "not shown",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S17",
+      "url": "https://developers.cloudflare.com/pages/get-started/direct-upload/",
+      "title": "Pages: Direct Upload",
+      "publisher": "Cloudflare Docs",
+      "published": "modified 2026-11-30",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S18",
+      "url": "https://developers.cloudflare.com/pages/platform/limits/",
+      "title": "Pages: Limits",
+      "publisher": "Cloudflare Docs",
+      "published": "modified 2026-11-28",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S19",
+      "url": "https://developers.cloudflare.com/pages/functions/pricing/",
+      "title": "Pages Functions: Pricing",
+      "publisher": "Cloudflare Docs",
+      "published": "modified 2026-09-08",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S20",
+      "url": "https://developers.cloudflare.com/web-analytics/get-started/",
+      "title": "Web Analytics: Get started",
+      "publisher": "Cloudflare Docs",
+      "published": "modified 2026-04-17",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S21",
+      "url": "https://www.cloudflare.com/web-analytics/",
+      "title": "Cloudflare Web Analytics",
+      "publisher": "Cloudflare",
+      "published": "not shown",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S22",
+      "url": "https://stripe.com/global",
+      "title": "Global availability",
+      "publisher": "Stripe",
+      "published": "not shown",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S23",
+      "url": "https://whish.money/",
+      "title": "Home page",
+      "publisher": "Whish Money",
+      "published": "not shown",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S24",
+      "url": "https://www.netcommerce.com.lb/",
+      "title": "Home page",
+      "publisher": "NetCommerce",
+      "published": "not shown (newest item 2026-11-17)",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S25",
+      "url": "https://faq.whatsapp.com/2565868990219715/",
+      "title": "How to use away messages",
+      "publisher": "WhatsApp Help Center",
+      "published": "not shown",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S26",
+      "url": "https://faq.whatsapp.com/501866148528310/",
+      "title": "How to use greeting messages",
+      "publisher": "WhatsApp Help Center",
+      "published": "not shown",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S27",
+      "url": "https://faq.whatsapp.com/1791149784551042/",
+      "title": "How to use quick replies",
+      "publisher": "WhatsApp Help Center",
+      "published": "not shown",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S28",
+      "url": "https://faq.whatsapp.com/1153795669452207/",
+      "title": "How to set up Meta Business Agent",
+      "publisher": "WhatsApp Help Center",
+      "published": "not shown",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S29",
+      "url": "https://faq.whatsapp.com/291930066973116/",
+      "title": "About using Meta Business Agent to chat with customers",
+      "publisher": "WhatsApp Help Center",
+      "published": "not shown",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S30",
+      "url": "https://faq.whatsapp.com/1868464300583929/",
+      "title": "How to teach Meta Business Agent",
+      "publisher": "WhatsApp Help Center",
+      "published": "not shown",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S31",
+      "url": "https://whatsappbusiness.com/products/business-app-get-started/",
+      "title": "Download WhatsApp Business App",
+      "publisher": "WhatsApp Business",
+      "published": "not shown (footer: 2026)",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S32",
+      "url": "https://whatsappbusiness.com/products/business-app-meta-one/",
+      "title": "Meta One on WhatsApp Business App",
+      "publisher": "WhatsApp Business",
+      "published": "not shown (footer: 2026)",
+      "retrieved": "2026-12-01",
+      "status": "read",
+      "note": "Says Meta Business Agent is free each month up to an included allowance. The size of the allowance and the Meta One prices are not on the page."
+    },
+    {
+      "id": "S33",
+      "url": "https://www.facebook.com/help/1698046970464236",
+      "title": "How to set up an automated instant reply for your Facebook Page",
+      "publisher": "Facebook Help Center",
+      "published": "not shown",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S34",
+      "url": "https://www.tidio.com/pricing/",
+      "title": "Pricing",
+      "publisher": "Tidio",
+      "published": "modified 2026-11-17 (page metadata)",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S35",
+      "url": "https://cal.com/pricing",
+      "title": "Pricing",
+      "publisher": "Cal.com",
+      "published": "not shown",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S36",
+      "url": "https://www.hubspot.com/products/crm",
+      "title": "Free CRM",
+      "publisher": "HubSpot",
+      "published": "not shown (footer: 2026)",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S37",
+      "url": "https://www.capcut.com/pricing",
+      "title": "Pricing",
+      "publisher": "CapCut",
+      "published": "not shown",
+      "retrieved": "2026-12-01",
+      "status": "read",
+      "note": "The page says displayed pricing is for reference only and the final price shows after sign-in."
+    },
+    {
+      "id": "S38",
+      "url": "https://calendly.com/pricing",
+      "title": "Pricing",
+      "publisher": "Calendly",
+      "published": "not shown",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S39",
+      "url": "https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/how-credits-work/",
+      "title": "How credits work",
+      "publisher": "Netlify Docs",
+      "published": "not shown",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S40",
+      "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+      "title": "GitHub Pages limits",
+      "publisher": "GitHub Docs",
+      "published": "not shown",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S41",
+      "url": "https://higgsfield.ai/creator-hub/help-center/integrations/what-is-higgsfield-mcp",
+      "title": "What is Higgsfield MCP",
+      "publisher": "Higgsfield Help Center",
+      "published": "not shown",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S42",
+      "url": "https://www.omt.com.lb/en",
+      "title": "Home page",
+      "publisher": "OMT",
+      "published": "not shown (newest item 2026-11-20)",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    },
+    {
+      "id": "S43",
+      "url": "https://www.facebook.com/business/help/203183363050448",
+      "title": "Best Practices for Minimum Budgets",
+      "publisher": "Meta Business Help Center",
+      "published": "not shown",
+      "retrieved": "2026-12-01",
+      "status": "title-only"
+    },
+    {
+      "id": "S44",
+      "url": "https://www.facebook.com/business/help/395965998733706",
+      "title": "About Inbox automations in Meta Business Suite",
+      "publisher": "Meta Business Help Center",
+      "published": "not shown",
+      "retrieved": "2026-12-01",
+      "status": "title-only"
+    },
+    {
+      "id": "S45",
+      "url": "https://www.canva.com/pricing/",
+      "title": "Pricing",
+      "publisher": "Canva",
+      "published": "not shown",
+      "retrieved": "2026-12-01",
+      "status": "blocked"
+    },
+    {
+      "id": "S46",
+      "url": "https://www.chatbase.co/pricing",
+      "title": "Pricing",
+      "publisher": "Chatbase",
+      "published": "not shown",
+      "retrieved": "2026-12-01",
+      "status": "read",
+      "note": "No free plan listed. The plan cards and the comparison table showed different yearly prices on this date, so no yearly price is quoted."
+    },
+    {
+      "id": "S47",
+      "url": "https://docs.netlify.com/deploy/create-deploys/",
+      "title": "Create deploys",
+      "publisher": "Netlify Docs",
+      "published": "last updated 2026-10-27",
+      "retrieved": "2026-12-01",
+      "status": "read"
+    }
+  ]
+}
