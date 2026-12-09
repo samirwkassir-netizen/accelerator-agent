@@ -2,7 +2,7 @@
 
 The Accelerator Agent is a Claude Code plugin. Its one-minute pitch, used word for word in the README and in both manifest files:
 
-> You bring a startup idea. The agent first tries to talk you out of it. If your idea survives the argument, it builds everything you need to launch and raise money: market research, a plan for your budget, where to get funding, a forecast and valuation, an animated investor deck, and a launch kit.
+> You bring a startup idea. The agent tests it like a tough but fair investor. If the idea holds up, it builds everything you need to launch and raise money: market research, a plan for your budget, where to get funding, a forecast and valuation, an animated investor deck, and a launch kit.
 
 The plugin is named `accelerator`, so every command is `/accelerator:<stage-id>`. The marketplace is named `accelerator-agent`, so the install id is `accelerator@accelerator-agent`. The public repo is `samirwkassir-netizen/accelerator-agent`. The licence is MIT, copyright 2026 Samir Kassir.
 
@@ -122,8 +122,9 @@ accelerator/<idea-slug>/
   05-financing-map/          options.md, financing-map.md
   06-forecast-valuation/     assumptions.json, model.xlsx, model-summary.json, valuation-explained.md
   07-investor-deck/          outline.md, deck.json, deck.html, numbers.md, build-report.txt, deck.pdf, shots/
-  08-launch-kit/             landing/index.html, landing/PUBLISH.md, social-plan.md,
-                             content-calendar.csv, content-calendar.md, tools.md, check-report.txt,
+  08-launch-kit/             landing/index.html, landing/PUBLISH.md, instagram-analysis.md,
+                             social-plan.md, content-calendar.csv, content-calendar.md,
+                             content-tools.md, tools.md, check-report.txt,
                              higgsfield-prompts.md, and fulfilment.md or chatbot/
   research/freshness/        <stage-id>.md, one per stage, written by the scout
   reviews/                   <NN>-<stage-id>.factcheck.md, <NN>-<stage-id>.critic-r<round>.md
@@ -223,7 +224,7 @@ Four scripts do the work that must not be left to a model's arithmetic or memory
 | `state.py` | `scripts/` (shared by every skill) | Owns the state, the ledger and the order of the loop |
 | `build_model.py` | `skills/forecast-valuation/scripts/` | Turns `assumptions.json` into `model.xlsx` and `model-summary.json`, then re-opens the workbook and re-checks every formula |
 | `build_deck.py` | `skills/investor-deck/scripts/` | Checks `deck.json` and builds the single-file `deck.html`; lists every figure with its source line |
-| `check_kit.py` | `skills/launch-kit/scripts/` | Checks the landing page, the calendar and the citations; makes the readable calendar |
+| `check_kit.py` | `skills/launch-kit/scripts/` | Checks the landing page, the calendar, the Instagram analysis, the AI tools sums and the citations; makes the readable calendar |
 
 Skills reach them through the two path variables Claude Code substitutes in a plugin skill's text and in its `allowed-tools` rules:
 

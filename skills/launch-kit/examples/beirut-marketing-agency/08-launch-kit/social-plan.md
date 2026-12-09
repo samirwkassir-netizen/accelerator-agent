@@ -11,6 +11,7 @@ Written 2026-12-01. Platform facts were checked on 2026-12-01 and each carries t
 - **How often:** three short videos a week, each posted to Instagram and TikTok, plus one Instagram carousel on Saturday. That takes about 7 hours of the 50 hours a week the two of you said you have.
 - **What you watch:** how many restaurant owners message you on WhatsApp, and the view rate of each reel.
 - **Ads:** none in the first four weeks. One small test after that, only if a video earns it.
+- **Fix first, from the Instagram analysis:** rewrite the bio, put the landing page in the bio link, post reels and not only photos.
 
 ## 2. What the platforms say they reward
 

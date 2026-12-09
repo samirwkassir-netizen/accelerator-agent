@@ -1,8 +1,8 @@
 # Putting one HTML page online for free: dated snapshot
 
-**Last checked: 2026-12-01.** Fallback only. Menu names and free limits change. The scout opens these docs again at run time and corrects any step that has moved. Ids point to `sources.json` in this folder.
+**Last checked: 2026-12-01; GitHub Pages rows checked again 2026-12-10.** Fallback only. Menu names and free limits change. The scout opens these docs again at run time and corrects any step that has moved. Ids point to `sources.json` in this folder.
 
-The landing page is one file, `landing/index.html`. Any of these three will host it. Write the steps into the kit for the one the founder picks, in the founder's words, with the date you checked them.
+The landing page is one file, `landing/index.html`. Any of these three will host it. Always offer the founder the choice, GitHub Pages included, with its warning. Write the steps into the kit for the one the founder picks, in the founder's words, with the date you checked them.
 
 ## Which one to suggest
 
@@ -10,7 +10,7 @@ The landing page is one file, `landing/index.html`. Any of these three will host
 |---|---|---|---|
 | **Cloudflare Pages** (first choice) | Requests to static files are "free and unlimited". 100 custom domains per project. Drag and drop takes up to 1,000 files of up to 25 MiB each. | A project made by drag and drop cannot be switched to Git later. Cloudflare's docs now also point new static sites to Workers static assets, so the menu wording may shift. | [H1, modified 2026-11-30] [H2, 2026-11-28] [H3, 2026-09-08] [H13, 2026-11-30] |
 | **Netlify** (second choice, best if you want a form with no code) | USD 0 plan with 300 credits a month. One live deploy costs 15 credits, bandwidth 20 credits per GB, and form submissions are free. | The limit is hard. When credits run out the site is paused and visitors see "Site not available" until the next month or an upgrade. Twenty updates in a month would use the whole allowance. | [H4, updated 2026-10-27] [H5, read 2026-12-01] [H6, read 2026-12-01] |
-| **GitHub Pages** (only for non-commercial pages) | Site up to 1 GB, soft limit of 100 GB of traffic a month. Free for public repositories. | GitHub's own rules say Pages is not allowed "as a free web-hosting service to run your online business", and that covers online shops. A plain page that describes a service is a grey area. Tell the founder this and prefer the two above for a business. | [H7, read 2026-12-01] [H8, read 2026-12-01] |
+| **GitHub Pages** (free, and the agent can set it up with `gh` if you say yes) | Site up to 1 GB, soft limit of 100 GB of traffic a month. With GitHub Free the repository must be public. | GitHub's terms, effective 2026-08-27 and read again on 2026-12-10, say Pages "is not intended for or allowed to be used as a free web hosting service to run your online business", nor for a site "primarily directed at either facilitating commercial transactions". A page that takes orders or payments is out. A page that only describes a business is a grey area. Tell the founder this plainly and let them choose. | [H7, read 2026-12-10] [H8, read 2026-12-10] [GH1, effective 2026-08-27] |
 
 ## Cloudflare Pages, drag and drop
 
@@ -47,14 +47,25 @@ The template's form block already carries these attributes behind a comment. Swi
 
 ## GitHub Pages
 
-Checked against [H7] on 2026-12-01. Read the warning in the table first.
+Checked against [H7] and [GH1] on 2026-12-10. Read the warning in the table first. Two ways: by hand, or the agent does it with the GitHub command line tool.
+
+**By hand**
 
 1. Make a free GitHub account.
 2. Select the **+** at the top right, then **New repository**.
-3. Name it `your-username.github.io`, all lower case. Keep it public. Switch **Add README** on. Select **Create repository**.
+3. Name it `your-username.github.io`, all lower case. With GitHub Free it must be public. Switch **Add README** on. Select **Create repository**.
 4. Add `index.html` to the repository. GitHub Pages uses it as the entry file.
-5. Open **Settings**, then **Pages** in the side menu, and choose the branch to publish from.
+5. Open **Settings**, then **Pages** in the side menu ("Code, planning, and automation" section), and choose the branch to publish from.
 6. Select **Visit site**. A change can take up to 10 minutes to show.
+
+**The agent does it, only after the founder says yes**
+
+Ask first, in these words: "I can create a public GitHub repository called <name> under your account, put the page in it and switch on GitHub Pages. It will be public. Shall I?" Run nothing before a clear yes. The founder logs in to `gh` themselves (`gh auth login`); the agent never asks for a password or token.
+
+1. In the `landing` folder: `git init`, `git add index.html`, `git commit -m "Landing page"`, and make sure the branch is called `main`.
+2. `gh repo create <name> --public --source=. --push` creates the repository and pushes the page [GH3, read 2026-12-10].
+3. `gh api -X POST repos/<owner>/<name>/pages -f "source[branch]=main" -f "source[path]=/"` switches Pages on. The endpoint is `POST /repos/{owner}/{repo}/pages`, and `source.path` may be `/` or `/docs` [GH2, read 2026-12-10].
+4. Give the founder the address shown under **Settings**, then **Pages**, and wait up to 10 minutes.
 
 ## A custom domain
 

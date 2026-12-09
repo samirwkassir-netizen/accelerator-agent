@@ -2,7 +2,7 @@
   "name": "accelerator",
   "displayName": "Accelerator Agent",
   "version": "0.1.0",
-  "description": "You bring a startup idea. The agent first tries to talk you out of it. If your idea survives the argument, it builds everything you need to launch and raise money: market research, a plan for your budget, where to get funding, a forecast and valuation, an animated investor deck, and a launch kit.",
+  "description": "You bring a startup idea. The agent tests it like a tough but fair investor. If the idea holds up, it builds everything you need to launch and raise money: market research, a plan for your budget, where to get funding, a forecast and valuation, an animated investor deck, and a launch kit.",
   "author": {
     "name": "Samir Kassir",
     "url": "https://samirkassir.me"

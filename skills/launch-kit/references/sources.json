@@ -1,6 +1,6 @@
 {
   "about": "Dated snapshot behind the launch-kit reference notes. Every page here was opened on the retrieved date. This file is a fallback: the scout's fresh search always wins. 'status' is 'read' when the page body was read, 'title-only' when the site served only a title to an automated reader, and 'blocked' when it refused. Nothing from a title-only or blocked page is used as a fact.",
-  "last_checked": "2026-12-01",
+  "last_checked": "2026-12-10",
   "sources": [
     {"id": "IG1", "publisher": "Instagram (Adam Mosseri)", "title": "Instagram Ranking Explained", "url": "https://about.instagram.com/blog/announcements/instagram-ranking-explained", "published": "2023-05-31", "retrieved": "2026-12-01", "status": "read"},
     {"id": "IG2", "publisher": "Instagram for Creators", "title": "Improving how reels are ranked and recommended (page: Helping creators of all sizes break through)", "url": "https://creators.instagram.com/blog/helping-creators-of-all-sizes-break-through", "published": "2025-02-26", "retrieved": "2026-12-01", "status": "read",
@@ -47,9 +47,9 @@
       "facts": [{"value": "300 credits per month", "what": "Free plan allowance, hard limit"}, {"value": "15 credits", "what": "one production deploy"}, {"value": "20 credits per GB", "what": "bandwidth"}, {"value": "2 credits per 10,000", "what": "web requests"}, {"value": "free", "what": "Netlify Forms submissions on credit-based plans"}]},
     {"id": "H6", "publisher": "Netlify", "title": "Pricing", "url": "https://www.netlify.com/pricing/", "published": "not shown", "retrieved": "2026-12-01", "status": "read",
       "facts": [{"value": "$0 forever", "what": "Free plan price"}]},
-    {"id": "H7", "publisher": "GitHub Docs", "title": "Creating a GitHub Pages site", "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site", "published": "not shown", "retrieved": "2026-12-01", "status": "read",
+    {"id": "H7", "publisher": "GitHub Docs", "title": "Creating a GitHub Pages site", "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site", "published": "not shown", "retrieved": "2026-12-10", "status": "read",
       "facts": [{"value": "up to 10 minutes", "what": "time for a change to show after you publish"}]},
-    {"id": "H8", "publisher": "GitHub Docs", "title": "GitHub Pages limits", "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits", "published": "not shown", "retrieved": "2026-12-01", "status": "read",
+    {"id": "H8", "publisher": "GitHub Docs", "title": "GitHub Pages limits", "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits", "published": "not shown", "retrieved": "2026-12-10", "status": "read",
       "facts": [{"value": "1 GB", "what": "largest published site"}, {"value": "100 GB per month", "what": "soft bandwidth limit"}, {"value": "10 builds per hour", "what": "soft build limit"}]},
     {"id": "H9", "publisher": "Netlify Docs", "title": "Forms setup", "url": "https://docs.netlify.com/manage/forms/setup/", "published": "last updated 2026-09-16", "retrieved": "2026-12-01", "status": "read"},
     {"id": "H10", "publisher": "Netlify Docs", "title": "Spam filters", "url": "https://docs.netlify.com/manage/forms/spam-filters/", "published": "last updated 2025-07-14", "retrieved": "2026-12-01", "status": "read"},
@@ -106,9 +106,34 @@
     {"id": "T5", "publisher": "Google Workspace", "title": "Google Sheets", "url": "https://workspace.google.com/products/sheets/", "published": "not shown", "retrieved": "2026-12-01", "status": "read", "note": "Says anyone with a Google Account can create in Sheets. Does not state a price for personal use."},
     {"id": "T6", "publisher": "Canva", "title": "Pricing", "url": "https://www.canva.com/pricing/", "published": "not shown", "retrieved": "2026-12-01", "status": "blocked"},
 
-    {"id": "HF1", "publisher": "Higgsfield Help Center", "title": "What is Higgsfield MCP", "url": "https://higgsfield.ai/creator-hub/help-center/integrations/what-is-higgsfield-mcp", "published": "not shown", "retrieved": "2026-12-01", "status": "read"},
+    {"id": "HF1", "publisher": "Higgsfield Help Center", "title": "What is Higgsfield MCP", "url": "https://higgsfield.ai/creator-hub/help-center/integrations/what-is-higgsfield-mcp", "published": "not shown", "retrieved": "2026-12-10", "status": "read"},
 
     {"id": "CC1", "publisher": "Claude Code Docs", "title": "Skills (docs page, read as markdown)", "url": "https://code.claude.com/docs/en/skills", "published": "not shown", "retrieved": "2026-12-01", "status": "read"},
-    {"id": "CC2", "publisher": "Claude Code Docs", "title": "Plugin manifest reference", "url": "https://code.claude.com/docs/en/plugins-reference", "published": "not shown", "retrieved": "2026-12-01", "status": "read"}
+    {"id": "CC2", "publisher": "Claude Code Docs", "title": "Plugin manifest reference", "url": "https://code.claude.com/docs/en/plugins-reference", "published": "not shown", "retrieved": "2026-12-01", "status": "read"},
+    {"id": "AI1", "publisher": "Google AI Studio", "title": "Gemini API pricing", "url": "https://aistudio.google.com/docs/pricing", "published": "not shown", "retrieved": "2026-12-10", "status": "read", "note": "ai.google.dev/gemini-api/docs/pricing redirects here. No Veo model is listed on this page on 2026-12-10."},
+    {"id": "AI2", "publisher": "Google Cloud", "title": "Vertex AI generative AI pricing (Veo section)", "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing", "published": "not shown", "retrieved": "2026-12-10", "status": "read"},
+    {"id": "AI3", "publisher": "Google AI for Developers", "title": "Gemini API available regions", "url": "https://ai.google.dev/gemini-api/docs/available-regions", "published": "not shown", "retrieved": "2026-12-10", "status": "read"},
+    {"id": "AI4", "publisher": "OpenAI", "title": "API pricing", "url": "https://developers.openai.com/api/docs/pricing", "published": "not shown", "retrieved": "2026-12-10", "status": "read", "note": "platform.openai.com/docs/pricing redirects here. No Sora model listed."},
+    {"id": "AI5", "publisher": "OpenAI", "title": "Image generation guide (cost tables)", "url": "https://developers.openai.com/api/docs/guides/image-generation", "published": "not shown", "retrieved": "2026-12-10", "status": "read"},
+    {"id": "AI6", "publisher": "OpenAI", "title": "Sora is here", "url": "https://openai.com/index/sora-is-here/", "published": "not shown", "retrieved": "2026-12-10", "status": "read", "note": "Page states the Sora product is no longer available as of 2026-04-26."},
+    {"id": "AI7", "publisher": "Higgsfield", "title": "Pricing (Markdown version)", "url": "https://higgsfield.ai/pricing.md", "published": "2026-12-09", "retrieved": "2026-12-10", "status": "read", "note": "https://higgsfield.ai/pricing showed no plan text to an automated reader; the .md version it links to was read."},
+    {"id": "AI8", "publisher": "Runway", "title": "Pricing", "url": "https://runway.com/pricing", "published": "not shown", "retrieved": "2026-12-10", "status": "read"},
+    {"id": "AI9", "publisher": "Kling AI", "title": "API pricing: video", "url": "https://kling.ai/document-api/pricing/base/video.md", "published": "not shown", "retrieved": "2026-12-10", "status": "read"},
+    {"id": "AI10", "publisher": "Kling AI", "title": "Kling API pricing page", "url": "https://kling.ai/dev/pricing", "published": "not shown", "retrieved": "2026-12-10", "status": "title-only"},
+    {"id": "AI11", "publisher": "MiniMax", "title": "Pricing overview", "url": "https://platform.minimax.io/docs/pricing/overview", "published": "not shown", "retrieved": "2026-12-10", "status": "read"},
+    {"id": "AI12", "publisher": "BytePlus", "title": "ModelArk model pricing", "url": "https://docs.byteplus.com/docs/en/modelark/model-pricing.md", "published": "not shown", "retrieved": "2026-12-10", "status": "read"},
+    {"id": "AI13", "publisher": "Alibaba Cloud", "title": "Model Studio: model invocation price", "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing", "published": "2026-12-09", "retrieved": "2026-12-10", "status": "read"},
+    {"id": "AI14", "publisher": "Black Forest Labs", "title": "Pricing", "url": "https://bfl.ai/pricing", "published": "not shown", "retrieved": "2026-12-10", "status": "read"},
+    {"id": "AI15", "publisher": "fal", "title": "Pricing", "url": "https://fal.ai/pricing", "published": "not shown", "retrieved": "2026-12-10", "status": "read"},
+    {"id": "AI16", "publisher": "RunPod", "title": "Pricing", "url": "https://www.runpod.io/pricing", "published": "not shown", "retrieved": "2026-12-10", "status": "read"},
+    {"id": "AI17", "publisher": "Hugging Face (Wan-AI)", "title": "Wan2.2-TI2V-5B model card, licence field", "url": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B", "published": "not shown", "retrieved": "2026-12-10", "status": "read"},
+    {"id": "AI18", "publisher": "Tencent Hunyuan (GitHub)", "title": "HunyuanVideo-1.5 LICENSE", "url": "https://raw.githubusercontent.com/Tencent-Hunyuan/HunyuanVideo-1.5/main/LICENSE", "published": "2025-11-21", "retrieved": "2026-12-10", "status": "read"},
+    {"id": "AI19", "publisher": "Hugging Face (Black Forest Labs)", "title": "FLUX.2-klein-4B model card, licence field", "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B", "published": "not shown", "retrieved": "2026-12-10", "status": "read"},
+    {"id": "AI20", "publisher": "Hugging Face (Black Forest Labs)", "title": "FLUX.2-dev and FLUX.2-klein-9B model cards, licence field", "url": "https://huggingface.co/black-forest-labs/FLUX.2-dev", "published": "not shown", "retrieved": "2026-12-10", "status": "read"},
+    {"id": "AI21", "publisher": "Google", "title": "Gemini subscriptions", "url": "https://gemini.google/subscriptions/", "published": "not shown", "retrieved": "2026-12-10", "status": "title-only", "note": "Page text was read but showed no prices to an automated reader."},
+    {"id": "GH1", "publisher": "GitHub Docs", "title": "GitHub Terms for Additional Products and Features (GitHub Pages section)", "url": "https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features", "published": "2026-08-27", "retrieved": "2026-12-10", "status": "read"},
+    {"id": "GH2", "publisher": "GitHub Docs", "title": "REST API endpoints for GitHub Pages: Create a GitHub Pages site", "url": "https://docs.github.com/en/rest/pages/pages", "published": "not shown", "retrieved": "2026-12-10", "status": "read"},
+    {"id": "GH3", "publisher": "GitHub CLI manual", "title": "gh repo create", "url": "https://cli.github.com/manual/gh_repo_create", "published": "not shown", "retrieved": "2026-12-10", "status": "read"},
+    {"id": "IGH1", "publisher": "Instagram Help Center", "title": "About Instagram insights", "url": "https://help.instagram.com/788388387972460", "published": "not shown", "retrieved": "2026-12-10", "status": "title-only", "note": "Also tried facebook.com/business/help/788388387972460: title only."}
   ]
 }

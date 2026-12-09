@@ -1,6 +1,6 @@
 ---
 name: launch-kit
-description: Stage 8 of the Accelerator. Builds the founder's launch kit. A one-file landing page they can put online for free, an Instagram and TikTok plan built only on what the platforms themselves publish about ranking, a four-week content calendar that fits the founder's hours, a tools shortlist with today's prices, and either delivery and payment options (products) or a customer-service chatbot setup (services). Use after the investor deck has passed or been skipped, or when the founder asks for a landing page, social media plan, content calendar, delivery options or a chatbot for an existing Accelerator project.
+description: Stage 8 of the Accelerator. Builds the founder's launch kit. A one-file landing page they can put online for free (GitHub Pages among the options), a study of the founder's Instagram and two or three competitors, an Instagram and TikTok plan built only on what the platforms themselves publish about ranking, a four-week content calendar that fits the founder's hours, a tools shortlist with today's prices, a cost comparison of AI image and video tools for the posts, and either delivery and payment options (products) or a customer-service chatbot setup (services). Use after the investor deck has passed or been skipped, or when the founder asks for a landing page, an Instagram analysis, AI content tool costs, social media plan, content calendar, delivery options or a chatbot for an existing Accelerator project.
 argument-hint: "[project-slug]"
 allowed-tools:
   - Bash(python3 "${CLAUDE_PLUGIN_ROOT}/scripts/state.py" *)
@@ -26,10 +26,10 @@ Then run the loop's steps 0 to 5 with the parameters below. One rule holds throu
 - Stage id `launch-kit`, folder `08-launch-kit/` (called K below).
 - Needs: `investor-deck` passed (or skipped).
 - Reads: `P/state.json` (`idea.type`, `idea.one_liner`, `founder.country`, `founder.capital_usd`, `founder.hours_per_week`, `founder.skills`, `founder.team`), `P/00-intake/intake.md`, `P/01-market-research/market-research.md`, `P/03-positioning/positioning.md`, `P/04-capital-plan/capital-plan.md` and `budget.csv`, `P/research/freshness/launch-kit.md`, `P/sources.json`, and `P/founder.md` in file mode.
-- Writes, always: `K/landing/index.html`, `K/landing/PUBLISH.md`, `K/social-plan.md`, `K/content-calendar.csv`, `K/content-calendar.md`, `K/tools.md`, `K/check-report.txt`, and `K/higgsfield-prompts.md` (or `K/media/` if visuals were generated).
+- Writes, always: `K/landing/index.html`, `K/landing/PUBLISH.md`, `K/instagram-analysis.md`, `K/social-plan.md`, `K/content-calendar.csv`, `K/content-calendar.md`, `K/content-tools.md`, `K/tools.md`, `K/check-report.txt`, and `K/higgsfield-prompts.md` (or `K/media/` if visuals were generated).
 - Writes, by branch: `K/fulfilment.md`, or `K/chatbot/README.md`, `knowledge.md`, `system-prompt.md` and `test-conversations.md`.
 - Rubric: `${CLAUDE_SKILL_DIR}/rubric.md`
-- References, all in `${CLAUDE_SKILL_DIR}/references/`: `scout-brief.md` (the scout's questions for this stage), `landing-page-guide.md` and `higgsfield.md` (how to do those parts), and six dated fallback notes that the scout's note overrides: `platform-ranking.md`, `ads-small-budget.md`, `free-hosting.md`, `chatbot-options.md`, `tools-starting-list.md`, `payments-delivery-lebanon-gulf.md`.
+- References, all in `${CLAUDE_SKILL_DIR}/references/`: `scout-brief.md` (the scout's questions for this stage), `landing-page-guide.md`, `instagram-analysis.md` and `higgsfield.md` (how to do those parts), and seven dated fallback notes that the scout's note overrides: `platform-ranking.md`, `ads-small-budget.md`, `free-hosting.md`, `chatbot-options.md`, `tools-starting-list.md`, `ai-content-tools.md`, `payments-delivery-lebanon-gulf.md`.
 - Templates: `${CLAUDE_SKILL_DIR}/assets/`.
 - Example: `${CLAUDE_SKILL_DIR}/examples/beirut-marketing-agency/`. It is a stand-alone illustration for a made-up service business. Read it once to see the standard. Do not copy its look, its words or its facts: its platform notes are as dated as the bundled references.
 
@@ -56,7 +56,7 @@ The questions for this stage are long, so they live in a brief file. Put this on
 Read the brief at ${CLAUDE_SKILL_DIR}/references/scout-brief.md and answer its numbered sections. Idea type: <idea.type>. Capital: USD <founder.capital_usd>. Hours per week: <founder.hours_per_week>. Branch: <fulfilment | chatbot | both | none>.
 ```
 
-On the `Bundled references` line give the absolute paths of the six dated fallback notes. The scout writes `P/research/freshness/launch-kit.md` and its pending sources file, and you merge them with the loop's `STATE merge-sources` command, exactly as in every other stage.
+On the `Bundled references` line give the absolute paths of the seven dated fallback notes. The scout writes `P/research/freshness/launch-kit.md` and its pending sources file, and you merge them with the loop's `STATE merge-sources` command, exactly as in every other stage.
 
 The brief makes the scout do four things every run: open the platforms' own pages again, look for a newer page that replaced an old one, search for tools that are new this year for each job, and check the rules and prices for the founder's country.
 
@@ -70,7 +70,7 @@ How freshness works in this stage:
 
 ## Generate (step 2)
 
-Write the kit yourself. Work through parts 1 to 9 in order. Each part feeds the next.
+Write the kit yourself. Work through parts 1 to 11 in order. Each part feeds the next.
 
 Citations follow the loop: a claim backed by the freshness note or an earlier stage cites its ledger id, `[S12]`. If you open a new page, cite it with a temporary key, `[N1]`, and list it in the pending file `K/launch-kit.sources.json`. You may run at most 8 web searches of your own, each to open a provider's or platform's own page.
 
@@ -84,11 +84,15 @@ Read `references/landing-page-guide.md`. Copy `assets/landing-template.html` to 
 - **Make it look like this idea.** Change the palette, the type, the hero layout and the hero drawing as the guide describes. Shipping the template's default look is a fail.
 - One file, inline CSS, no frameworks, no web fonts, no scripts from elsewhere. The only outside address allowed is a form endpoint the founder supplies.
 - The page is for customers, so it carries no citations and may write the price the way customers in that country expect to see it.
-- Write `K/landing/PUBLISH.md`: the steps to put the page online for free with the host the founder picks, taken from the scout's note (fallback: `references/free-hosting.md`), with the date checked and what to test once it is live.
+- Write `K/landing/PUBLISH.md`: the steps to put the page online for free with the host the founder picks, taken from the scout's note (fallback: `references/free-hosting.md`), with the date checked and what to test once it is live. Offer the hosts side by side, GitHub Pages included with GitHub's own rule on business use quoted. If the founder picks GitHub Pages and `gh` is installed, offer to create the repository and switch Pages on with the commands in `free-hosting.md`; run them only after a clear yes. The founder logs in to `gh` themselves. In file mode, write the steps only.
 
-### 2. Social plan
+### 2. Instagram analysis
 
-Fill `assets/social-plan-template.md` into `K/social-plan.md`.
+Read `references/instagram-analysis.md` and follow it. Fill `assets/instagram-analysis-template.md` into `K/instagram-analysis.md`: the founder's account and two or three competitors named in the market research. Use, in this order, a connected tool that reads the account (found by its tool descriptions, used only after the founder says yes), numbers or screenshots the founder shares, or the public profile page. Never ask for a password, never log in, never read private data. Mark every line `Observed` or `Guess (agent)`. The three things to fix first feed the social plan.
+
+### 3. Social plan
+
+Fill `assets/social-plan-template.md` into `K/social-plan.md`. Start from the three fixes in `K/instagram-analysis.md`.
 
 - Section 2 states only what the platforms published, each line with its ledger id and the platform's own date. Include what they have **not** said, so nobody invents it.
 - What to post, formats and hooks come from positioning plus those platform facts. Write hooks the founder could say out loud without feeling silly.
@@ -96,7 +100,7 @@ Fill `assets/social-plan-template.md` into `K/social-plan.md`.
 - Measurement uses numbers the founder can see in the apps, with week one as the baseline. Do not quote benchmark rates unless a first-party source gives them.
 - Ads: state the money the capital plan sets aside, the official minimums and policy points from the scout (dated), what that money can and cannot do, and your advice. If the budget is below the official minimum, say that ads are out of reach for now. Never tell the founder to spend money the capital plan does not have. You never run or pay for an ad.
 
-### 3. Content calendar
+### 4. Content calendar
 
 Start from `assets/content-calendar-header.csv`. Columns, in this order:
 
@@ -109,15 +113,19 @@ Start from `assets/content-calendar-header.csv`. Columns, in this order:
 
   `CHECK calendar-md "K/content-calendar.csv" "K/content-calendar.md"`
 
-### 4. Tools
+### 5. Content tools
+
+Read `references/ai-content-tools.md`; the scout's section 8 wins over it. Fill `assets/content-tools-template.md` into `K/content-tools.md`: today's prices for the image and video tools that fit this founder, the need counted from the calendar, three setups (cheapest, balanced, best quality) with every sum written out in the vendor's own unit, compared with the money in the capital plan, and one recommendation. A tool whose page could not be read today has no price. Nothing is generated here.
+
+### 6. Tools
 
 Fill `assets/tools-template.md` into `K/tools.md`: one tool per job (site, payments, customer list, booking, design or video, analytics, replies), each with today's price, the free option, whether it works in the founder's country, the date and the source. Say at the top that prices change. `references/tools-starting-list.md` is a dated starting point and **the scout's fresh search wins**: if the scout found a newer or cheaper tool that works in the founder's country, use it. A tool whose pricing page could not be read today goes under "Looked at and not recommended", with no price. The total monthly cost must fit the capital plan. No tool in the kit needs an API key or any code from the founder.
 
-### 5. Products: fulfilment
+### 7. Products: fulfilment
 
 Fill `assets/fulfilment-template.md` into `K/fulfilment.md` from the scout's search for the founder's country: ways to take money that really accept businesses there, couriers, cash on delivery where a source shows it is the norm, cross-border options. Each named, linked, dated, with the published cost or "not published, ask them". `references/payments-delivery-lebanon-gulf.md` shows the standard.
 
-### 6. Services: chatbot
+### 8. Services: chatbot
 
 Read `references/chatbot-options.md`, then fill the four templates in `assets/chatbot/` into `K/chatbot/`.
 
@@ -128,17 +136,17 @@ Read `references/chatbot-options.md`, then fill the four templates in `assets/ch
 
 The bot must never promise what the founder cannot deliver. Reply times, guarantees and refunds appear only if the founder stated them.
 
-### 7. Visuals: Higgsfield is optional
+### 9. Visuals: Higgsfield is optional
 
 Read `references/higgsfield.md` and follow it exactly. In short: if a connected server offers a balance tool, cost estimate tools and generation tools, you may offer to make visuals for a few calendar rows. Show the credit cost in a table first and wait for a clear yes. In file mode there is nobody to say yes, so nothing is generated. Otherwise write `K/higgsfield-prompts.md` from `assets/higgsfield-prompts-template.md` with a phone shot list and ready prompts. Never treat a missing connection as a problem.
 
-### 8. Merge sources
+### 10. Merge sources
 
 If you wrote `K/launch-kit.sources.json`, merge it, with one `--rewrite` for each document that uses its keys:
 
-`STATE merge-sources P --pending "K/launch-kit.sources.json" --rewrite "K/social-plan.md" --rewrite "K/tools.md" --stage launch-kit --by launch-kit`
+`STATE merge-sources P --pending "K/launch-kit.sources.json" --rewrite "K/instagram-analysis.md" --rewrite "K/social-plan.md" --rewrite "K/content-tools.md" --rewrite "K/tools.md" --stage launch-kit --by launch-kit`
 
-### 9. Check your own work
+### 11. Check your own work
 
 `CHECK check "K" --type <idea.type> --hours-per-week <founder.hours_per_week> --sources "P/sources.json"`
 
@@ -152,7 +160,7 @@ After any change to a file in K, in any round, run `CHECK calendar-md` again if 
 
 ## Fact-check and critic (steps 3 and 4)
 
-Files to check: `K/social-plan.md`, `K/tools.md`, `K/landing/index.html`, `K/landing/PUBLISH.md`, `K/content-calendar.csv`, and `K/fulfilment.md` or the four files in `K/chatbot/`. The fact-checker verifies every platform claim, ad minimum, price, limit, link and "works in <country>" against its ledger source, and checks that nothing on the landing page or in the chatbot files states a fact about the business that the founder did not give.
+Files to check: `K/instagram-analysis.md`, `K/social-plan.md`, `K/content-tools.md`, `K/tools.md`, `K/landing/index.html`, `K/landing/PUBLISH.md`, `K/content-calendar.csv`, and `K/fulfilment.md` or the four files in `K/chatbot/`. The fact-checker verifies every platform claim, ad minimum, price (AI tool prices included), limit, link and "works in <country>" against its ledger source, and checks that nothing on the landing page or in the chatbot files states a fact about the business that the founder did not give.
 
 Files to score: every file in K, including `check-report.txt`.
 
@@ -160,7 +168,7 @@ Files to score: every file in K, including `check-report.txt`.
 
 1. **Your page:** the path of `K/landing/index.html`, how it looks on a phone (or that it was not viewed), and the steps to put it online with the host they chose.
 2. **This week:** the rows of week one from the calendar, and the time they need against the hours the founder has.
-3. **Your tools:** the shortlist and the total monthly cost against the capital plan.
+3. **Your tools:** the shortlist and the total monthly cost against the capital plan, the three fixes from the Instagram analysis, and the AI content setup recommended with its four-week cost.
 4. **Your branch:** the delivery and payment options, or which chatbot option to switch on first.
 5. **What we could not find,** and where to check each item. Any placeholder the founder must replace.
 

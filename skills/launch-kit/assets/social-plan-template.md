@@ -9,6 +9,7 @@ Written {{DATE}}. Platform facts were checked on {{SCOUT_DATE}} and each carries
 - **How often:** {{POSTS_PER_WEEK}} a week. That takes about {{HOURS}} of the {{HOURS_PER_WEEK}} hours a week you said you have.
 - **What you watch:** {{TWO_NUMBERS}}
 - **Ads:** {{ADS_ONE_LINE}}
+- **Fix first, from the Instagram analysis:** {{THREE_FIXES_IN_ONE_LINE}}
 
 ## 2. What the platforms say they reward
 

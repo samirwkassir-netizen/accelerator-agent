@@ -358,6 +358,49 @@ def check_doc(kit, name, rep, min_cites=1, ledger=None, need_date=True):
     return text
 
 
+NUM = r"(\d[\d,]*(?:\.\d+)?)"
+SUM = re.compile(NUM + r"[^\d\n=x\u00d7]{0,30}?\s[x\u00d7]\s*(?:USD\s*)?" + NUM + r"[^\n=]*?=\s*(?:USD\s*)?" + NUM)
+
+
+def _num(text):
+    return float(text.replace(",", ""))
+
+
+def check_instagram(kit, rep, ledger):
+    name = "instagram-analysis.md"
+    text = check_doc(kit, name, rep, min_cites=0, ledger=ledger)
+    if not text:
+        return
+    if not re.search(r"\bObserved\b", text):
+        rep.err(name, "no line is marked Observed; mark what was seen and where")
+    m = re.search(r"(?is)three things to fix first(.*?)(\n## |\Z)", text)
+    if not m:
+        rep.err(name, "no section \"Three things to fix first\"")
+    elif len(re.findall(r"(?m)^\s*[1-9]\.\s+\S", m.group(1))) < 3:
+        rep.err(name, "\"Three things to fix first\" needs three numbered items")
+    for line in text.splitlines():
+        if re.search(r"(?i)password|login code|cookie", line) and not re.search(r"(?i)\bnever\b|\bnot\b|\bno\b", line):
+            rep.err(name, "mentions a password, login code or cookie without saying it was never asked for")
+            break
+
+
+def check_content_tools(kit, rep, ledger):
+    name = "content-tools.md"
+    text = check_doc(kit, name, rep, min_cites=3, ledger=ledger)
+    if not text:
+        return
+    for setup in ("Cheapest", "Balanced", "Best quality"):
+        if not re.search(r"(?im)^#+\s*" + setup, text):
+            rep.err(name, f"no heading for the \"{setup}\" setup")
+    sums = SUM.findall(text)
+    if len(sums) < 3:
+        rep.err(name, f"shows {len(sums)} sum(s) like \"8 images x USD 0.0336 = USD 0.27\", needs at least one per setup")
+    for a, b, c in sums:
+        got, said = _num(a) * _num(b), _num(c)
+        if abs(got - said) > max(0.01, 0.02 * said):
+            rep.err(name, f"sum looks wrong: {a} x {b} is {got:.4g}, not {c}")
+
+
 def load_ledger(path):
     data = json.loads(read(path))
     items = data["sources"] if isinstance(data, dict) else data
@@ -376,7 +419,9 @@ def check_kit(kit, idea_type=None, hours_per_week=None, max_share=0.3, sources=N
     check_calendar(os.path.join(kit, "content-calendar.csv"), rep, hours_per_week, max_share)
     if not os.path.isfile(os.path.join(kit, "content-calendar.md")):
         rep.err("content-calendar.md", "file is missing (make it with the calendar-md command)")
+    check_instagram(kit, rep, ledger)
     check_doc(kit, "social-plan.md", rep, min_cites=5, ledger=ledger)
+    check_content_tools(kit, rep, ledger)
     check_doc(kit, "tools.md", rep, min_cites=3, ledger=ledger)
     if idea_type in ("product", "marketplace"):
         check_doc(kit, "fulfilment.md", rep, min_cites=3, ledger=ledger)
@@ -411,6 +456,24 @@ GOOD_PAGE = """<!doctype html><html lang="en"><head><meta charset="utf-8">
 <a data-cta href="https://wa.me/1">Message us</a></body></html>"""
 
 
+IG_OK = """Written 2026-12-01. We never asked for your password.
+| Bio | Says nothing about who it is for | Observed | public page, 2026-12-01 |
+## 3. Three things to fix first
+1. Rewrite the bio.
+2. Fix the link.
+3. Post one reel a week.
+"""
+
+TOOLS_OK = """Checked 2026-12-01. Prices [S1] [S2] [S3].
+### Cheapest
+- 8 images x USD 0.0336 = USD 0.27
+### Balanced
+- 8 images x USD 0.134 = USD 1.07
+### Best quality
+- 40 seconds x USD 0.157 a second = USD 6.28
+"""
+
+
 def _write(path, text):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
@@ -429,6 +492,8 @@ def _make_kit(root):
     cited = "Checked 2026-12-01. " + " ".join(f"Claim [S{i}]." for i in range(1, 7))
     _write(os.path.join(root, "social-plan.md"), cited)
     _write(os.path.join(root, "tools.md"), cited)
+    _write(os.path.join(root, "instagram-analysis.md"), IG_OK)
+    _write(os.path.join(root, "content-tools.md"), TOOLS_OK)
     _write(os.path.join(root, "chatbot", "README.md"), cited)
     _write(os.path.join(root, "chatbot", "knowledge.md"), "Updated 2026-12-01.")
     _write(os.path.join(root, "chatbot", "system-prompt.md"), "Prompt.")
@@ -473,6 +538,28 @@ def self_test():
         cal = os.path.join(root, "content-calendar.csv")
         _write(cal, ",".join(HEADER) + "\n2026-12-07,Instagram,Reel,Hook,Film,,Shares,60\n")
         expect("empty cells")
+        _write(cal, "\n".join([",".join(HEADER)] + [
+            f"{(dt.date(2026, 12, 7) + dt.timedelta(days=i)).isoformat()},Instagram,Reel,Hook,Film,Message us,Shares,60"
+            for i in range(0, 28, 2)]) + "\n")
+        ig = os.path.join(root, "instagram-analysis.md")
+        _write(ig, IG_OK.replace("Observed", "Seen"))
+        expect("marked Observed")
+        _write(ig, IG_OK.replace("3. Post one reel a week.\n", ""))
+        expect("three numbered items")
+        _write(ig, IG_OK + "Send your password so we can look.\n")
+        expect("password")
+        _write(ig, IG_OK)
+        ct = os.path.join(root, "content-tools.md")
+        _write(ct, TOOLS_OK.replace("= USD 0.27", "= USD 2.70"))
+        expect("sum looks wrong")
+        _write(ct, TOOLS_OK.replace("### Balanced", "### Middle"))
+        expect("Balanced")
+        _write(ct, TOOLS_OK.replace("8 images x USD 0.134 = USD 1.07", "About a dollar"))
+        expect("needs at least one per setup")
+        _write(ct, TOOLS_OK)
+        _write(plan, "Checked 2026-12-01. " + " ".join(f"Claim [S{i}]." for i in range(1, 7)))
+        rep = check_kit(root, "service", hours_per_week=40, sources=src)
+        assert not rep.errors, rep.items
     print("self-test passed")
 
 

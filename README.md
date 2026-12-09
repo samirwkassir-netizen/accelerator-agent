@@ -1,6 +1,8 @@
 # Accelerator Agent
 
-You bring a startup idea. The agent first tries to talk you out of it. If your idea survives the argument, it builds everything you need to launch and raise money: market research, a plan for your budget, where to get funding, a forecast and valuation, an animated investor deck, and a launch kit.
+From a startup idea to a launch plan.
+
+You bring a startup idea. The agent tests it like a tough but fair investor. If the idea holds up, it builds everything you need to launch and raise money: market research, a plan for your budget, where to get funding, a forecast and valuation, an animated investor deck, and a launch kit.
 
 It is a plugin for [Claude Code](https://code.claude.com/docs/en/overview). It is open source, under the MIT licence.
 
@@ -72,7 +74,7 @@ Each stage is its own command, so you can run one on its own once the stages bef
 | 5 | `/accelerator:financing-map` | Real, named funding options verified for your country. Equity and debt in plain words. | [docs](docs/stages/05-financing-map.md) |
 | 6 | `/accelerator:forecast-valuation` | A real spreadsheet with bear, base and bull cases, and a valuation done three ways. | [docs](docs/stages/06-forecast-valuation.md) |
 | 7 | `/accelerator:investor-deck` | An animated pitch deck in a single HTML file, with every number taken from the sources ledger or the forecast model. | [docs](docs/stages/07-investor-deck.md) |
-| 8 | `/accelerator:launch-kit` | A landing page, a social media plan, a content calendar, and delivery or chatbot options. | [docs](docs/stages/08-launch-kit.md) |
+| 8 | `/accelerator:launch-kit` | A landing page (free hosting, GitHub Pages included), an Instagram analysis, a social media plan, a content calendar, AI content tool costs, and delivery or chatbot options. | [docs](docs/stages/08-launch-kit.md) |
 
 Two more commands: `/accelerator:start` runs the stages in order and resumes a run, and `/accelerator:status` shows where a run stands.
 

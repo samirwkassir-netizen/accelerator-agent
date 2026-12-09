@@ -428,6 +428,60 @@
       "published": "last updated 2026-10-27",
       "retrieved": "2026-12-01",
       "status": "read"
+    },
+    {
+      "id": "S48",
+      "url": "https://aistudio.google.com/docs/pricing",
+      "title": "Gemini API pricing",
+      "publisher": "Google AI Studio",
+      "published": null,
+      "retrieved": "2026-12-10",
+      "status": "read"
+    },
+    {
+      "id": "S49",
+      "url": "https://ai.google.dev/gemini-api/docs/available-regions",
+      "title": "Gemini API available regions",
+      "publisher": "Google AI for Developers",
+      "published": null,
+      "retrieved": "2026-12-10",
+      "status": "read"
+    },
+    {
+      "id": "S50",
+      "url": "https://higgsfield.ai/pricing.md",
+      "title": "Pricing (Markdown version)",
+      "publisher": "Higgsfield",
+      "published": "2026-12-09",
+      "retrieved": "2026-12-10",
+      "status": "read"
+    },
+    {
+      "id": "S51",
+      "url": "https://runway.com/pricing",
+      "title": "Pricing",
+      "publisher": "Runway",
+      "published": null,
+      "retrieved": "2026-12-10",
+      "status": "read"
+    },
+    {
+      "id": "S52",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "title": "Model Studio: model invocation price",
+      "publisher": "Alibaba Cloud",
+      "published": "2026-12-09",
+      "retrieved": "2026-12-10",
+      "status": "read"
+    },
+    {
+      "id": "S53",
+      "url": "https://kling.ai/dev/pricing",
+      "title": "Kling API pricing page",
+      "publisher": "Kling AI",
+      "published": null,
+      "retrieved": "2026-12-10",
+      "status": "title-only"
     }
   ]
 }

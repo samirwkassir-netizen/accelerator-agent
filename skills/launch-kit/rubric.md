@@ -1,6 +1,6 @@
 # Rubric: launch kit
 
-The critic scores every file in `08-launch-kit/`. Read `state.json` for the idea type, country, capital and hours per week, `03-positioning/positioning.md` for the promise, `04-capital-plan/capital-plan.md` and `budget.csv` for the marketing and tools money, `research/freshness/launch-kit.md` for what the scout found, and `sources.json` for the ledger. `08-launch-kit/check-report.txt` is the output of the stage's own check script; if `08-launch-kit/landing/shots/` holds pictures of the page, look at them.
+The critic scores every file in `08-launch-kit/`. Read `state.json` for the idea type, country, capital and hours per week, `01-market-research/market-research.md` for the competitors, `03-positioning/positioning.md` for the promise, `04-capital-plan/capital-plan.md` and `budget.csv` for the marketing and tools money, `research/freshness/launch-kit.md` for what the scout found, and `sources.json` for the ledger. `08-launch-kit/check-report.txt` is the output of the stage's own check script; if `08-launch-kit/landing/shots/` holds pictures of the page, look at them.
 
 Be strict. The founder will put this page online and spend real evenings on this plan.
 
@@ -24,7 +24,7 @@ Score the branch that applies in C5: `fulfilment.md` for a product (or a marketp
 - Automatic fail: the calendar needs more hours in any week than the founder said they have, or the plan spends money the capital plan does not set aside. An ad minimum, fee or policy point with no dated official source.
 
 ## C4. The landing page works
-- Pass: the promise matches positioning, in one line, in the customer's words; a stranger knows what this is in five seconds. Who it is for, how it works, proof and the one action are all present, or deliberately removed with a reason. It looks made for this idea: palette, type, hero layout and hero picture all differ from the template defaults. On a phone (390 px wide): no sideways scroll, readable text, buttons at least 48 px tall. Accessibility: `lang` set, one `h1`, headings in order, descriptions on pictures, labels on fields, visible focus, contrast at least 4.5 to 1, motion respects `prefers-reduced-motion`. `landing/PUBLISH.md` gives steps for one host, dated, that a non-technical person could follow. `check-report.txt` shows no errors.
+- Pass: the promise matches positioning, in one line, in the customer's words; a stranger knows what this is in five seconds. Who it is for, how it works, proof and the one action are all present, or deliberately removed with a reason. It looks made for this idea: palette, type, hero layout and hero picture all differ from the template defaults. On a phone (390 px wide): no sideways scroll, readable text, buttons at least 48 px tall. Accessibility: `lang` set, one `h1`, headings in order, descriptions on pictures, labels on fields, visible focus, contrast at least 4.5 to 1, motion respects `prefers-reduced-motion`. `landing/PUBLISH.md` gives steps for one host, dated, that a non-technical person could follow; if it is GitHub Pages, GitHub's rule on business use is quoted with its date, and any `gh` command was run only after a recorded yes. `check-report.txt` shows no errors.
 - Partly: the page works and is honest, but it still looks close to the template, or the publish steps skip a detail a first-timer needs.
 - Automatic fail: more than one call to action on the page, or a call to action that goes nowhere. An outside request from the page other than one form endpoint the founder supplied. `check-report.txt` is missing or shows an error.
 
@@ -54,8 +54,20 @@ Both:
 - Pass, if not: `higgsfield-prompts.md` gives a phone shot list first and prompts second, and marks what must be real.
 - Automatic fail: visuals were generated with no recorded yes from the founder, or in file mode.
 
+## C9. The Instagram analysis is honest
+- Pass: `instagram-analysis.md` says how it looked (connected tool, the founder's own screenshots or numbers, or the public page only) and covers the founder's account (or says there is none yet) and two or three competitors from the market research. Every line is marked `Observed`, with where and when, or `Guess (agent)`, with a reason. Every number was seen on a screen, a connected tool or a public page; anything that could not be seen is listed. Where only public pages were used, the file says that public pages show little. The three fixes point to observed lines, and the social plan starts from them.
+- Partly: one or two lines are not marked, or a competitor is not from the market research.
+- Automatic fail: an invented number about any account (followers, likes, views, rates, averages). A request for the founder's password, login code or cookie, or any login on their behalf. Private data read or recorded: direct messages, follower lists, data about individual followers, a private account, or another account's insights.
+
+## C10. The AI content tools comparison adds up
+- Pass: `content-tools.md` counts the need from the calendar and labels the count as an assumption. Each tool row has today's price in the vendor's own unit, the free option, one line on use or licence terms, a country note where the page gives one, the date and a ledger id. Three setups (cheapest, balanced, best quality) each show their sums line by line, and the totals are right. The recommendation fits the money in the capital plan. Rows that must be real are never counted for generation. Pages that could not be read are listed with no price. Higgsfield, if mentioned, follows C8.
+- Partly: one sum is missing its working, or one row lacks its date or terms line.
+- Automatic fail: a price, free quota or licence term with no source read on the day, or one that differs from its source. A per-post cost with no arithmetic shown. A recommendation that spends money the capital plan does not have.
+
 ## What not to mark down
 
 - A small kit. One post a week is a pass if that is what the founder's hours allow.
 - No ads. "Ads are out of reach on this budget" is a correct answer when the minimums say so.
+- A thin Instagram analysis when the founder has no account yet or shared nothing and public pages showed little, as long as it says so.
+- A cheapest setup of USD 0 (phone only, or free quotas). That is often the right advice.
 - A page with no proof section, when the business is new and the page says so.

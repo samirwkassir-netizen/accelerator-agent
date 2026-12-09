@@ -1,16 +1,21 @@
 # Optional Higgsfield integration
 
-**Last checked: 2026-12-01.** Higgsfield is a paid image and video generator. This skill never needs it. A founder with a phone camera and the shot lists in the kit can do the whole calendar. If the founder has connected the Higgsfield MCP server to Claude, the skill may offer to make some visuals for the calendar, and only after showing the cost and getting a yes.
+**Last checked: 2026-12-10.** Higgsfield is a paid image and video generator. This skill never needs it. A founder with a phone camera and the shot lists in the kit can do the whole calendar. If the founder has connected the Higgsfield MCP server to Claude, the skill may offer to make some visuals for the calendar, and only after showing the cost and getting a yes.
 
 This note is a fallback. Tool names, credit rules and plans change: what the connected server's own tool descriptions say today, and what the scout finds on the Higgsfield help page, win over this file.
 
 ## What Higgsfield says about its MCP server
 
-From the Higgsfield help centre page "What is Higgsfield MCP" [HF1, undated, read 2026-12-01]:
+From the Higgsfield help centre page "What is Higgsfield MCP" [HF1, undated, read again 2026-12-10]:
 
 - The server address is `https://mcp.higgsfield.ai/mcp`. Any MCP client can connect with it. No API key is needed. It uses the credits already on the founder's Higgsfield account.
-- It can make images and videos and save them to the account's Assets, and it can check the credit balance.
+- It can make images and videos and save them to the account's Assets, and it can check the credit balance. On 2026-12-10 the page also lists ad tools (Marketing Studio and Ad Multiplier). The launch kit does not use them.
+- No API key: the page says it "connects through OAuth authorization".
 - "Everything generated through MCP deducts credits, regardless of your plan." Unlimited plans and free generations apply only on the Higgsfield website. This matters: a founder on an unlimited plan may be able to make the same image on the website without spending credits. Tell them so before generating.
+
+## Plans and prices
+
+Higgsfield's pricing page (last updated 2026-12-09, read 2026-12-10) lists Starter at USD 19 a month with 270 credits and Plus at USD 59 a month (USD 30 a month billed yearly) with 1,200 credits, and a Free plan with "no monthly credits" [AI7]. It does not publish credits per generation: the cost is shown before each generation, which is why the estimate tools below matter. Compare it with the other tools in `ai-content-tools.md` before recommending a plan. Never buy or change a plan for the founder.
 
 ## How the skill detects the tools
 
@@ -22,7 +27,7 @@ Treat Higgsfield as connected only if the tool list in this session has one serv
 2. cost estimate tools (seen as `estimate_image_cost` and `estimate_video_cost`),
 3. generation tools (seen as `generate_image` and `generate_video`).
 
-Those names were seen in a Claude session with the server connected on 2026-12-01. They can change. If the names differ, read the tool descriptions: a balance tool that reports "credits and current subscription plan", and estimate tools that say they "submit no job". If you cannot find a cost estimate tool, treat Higgsfield as **not connected**. No estimate, no generation.
+Those names were seen in a Claude session with the server connected on 2026-12-01 and were the same on 2026-12-10. The same server now also offers tools to publish to TikTok, read and write Meta ads, and predict virality; the launch kit never calls them. Names can change. If the names differ, read the tool descriptions: a balance tool that reports "credits and current subscription plan", and estimate tools that say they "submit no job". If you cannot find a cost estimate tool, treat Higgsfield as **not connected**. No estimate, no generation.
 
 Tools may be listed but not loaded. If your client defers tool schemas, load the balance and estimate tools first. Do not load or call a generation tool until the founder has said yes.
 

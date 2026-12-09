@@ -1,10 +1,10 @@
 # Scout brief for the launch kit
 
-Last reviewed: 2026-12-02. The page addresses below are starting points with the dates they carried on 2026-12-01. They are not answers: open each one again, and look for a newer page before trusting an old one.
+Last reviewed: 2026-12-10. The page addresses below are starting points with the dates they carried on 2026-12-01. They are not answers: open each one again, and look for a newer page before trusting an old one.
 
 This file is the question list for the scout in stage 8. The stage loop's scout message points here and adds the founder's country, the idea, the idea type, the capital in US dollars, the hours per week and the branch (fulfilment, chatbot, both or none). You are the scout. Answer the numbered sections below, then write the two files named in the message, in the scout's usual shape (the last section says how).
 
-Budget for this stage: up to 20 searches and 30 page fetches, because the launch kit depends on more live pages than any other stage. Open pages several at a time. Spend the budget in the order of the sections. If it runs out, list what is left under "Could not confirm".
+Budget for this stage: up to 20 searches and 30 page fetches, because the launch kit depends on more live pages than any other stage. Open pages several at a time. Spend the budget in the order of the sections, but keep 8 page fetches for section 8, which goes straight to known pricing pages and needs few searches. If it runs out, list what is left under "Could not confirm".
 
 ## Ground rules
 
@@ -55,6 +55,7 @@ Confirm the current steps and free limits on:
 - `https://developers.cloudflare.com/pages/get-started/direct-upload/` and `https://developers.cloudflare.com/pages/platform/limits/`
 - `https://docs.netlify.com/deploy/create-deploys/` and Netlify's current free plan limits
 - `https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits` (check whether the rule against running a business on Pages still stands)
+- `https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features`, the GitHub Pages section (effective 2026-08-27 when last read). Quote the current sentence on business use.
 
 Report any menu name or limit that differs from `free-hosting.md`.
 
@@ -92,6 +93,17 @@ Skip this section unless the branch is chatbot or both.
 - Any change the platforms announced in the last 12 months to what they recommend, limit or label (for example rules on AI-made content, original content or reposts).
 - Whether the Higgsfield help page in `higgsfield.md` still describes its MCP server the same way. One fetch. Skip it if the budget is short.
 
+## 8. AI tools for images and short videos (always)
+
+Start from `ai-content-tools.md` (last checked 2026-12-10). Open each vendor's own pricing page again; the starting points are its ids in `sources.json`. For each row record: the current model name, the price in the vendor's own unit (per month, per credit, per image, per second), the free option, the use or licence terms in one line, whether sign-up is open in the founder's country if the page says, and the page's date.
+
+- **Google:** find the newest "Nano Banana" image model and the newest video model (Veo or its successor) on Google's own pricing pages. Names change often: on 2026-12-10 the Gemini API page listed "Gemini Nano Banana 3" and "Gemini Omni 1.2 Flash", and Veo 3.1 was priced on Vertex AI.
+- **Higgsfield, OpenAI, Runway, Kling:** the plan or API page. Kling's plans page served only a title on 2026-12-10; try again.
+- **Lower cost:** at least three of: Alibaba Model Studio (Wan, Qwen), BytePlus ModelArk (Seedream, Seedance), MiniMax, FLUX, a pay-per-use host such as fal, and one open-source model with its licence read on the model card or licence file (some licences exclude regions or forbid commercial use: say which).
+- If budget is short, keep Google, the two cheapest and Higgsfield, and list the rest under "Could not confirm".
+
+Report under "What is current" as `8. AI content tools`, one line per tool, each with its `[N..]`.
+
 ## What to write
 
 Write the two files the message names, in the scout's standard shape. Nothing else.
@@ -117,6 +129,8 @@ Checked on: YYYY-MM-DD
 6. Chatbot options           (or "skipped: not this branch")
 7. Changed rules and new tools
    - <rule or tool, with its date> [N6]
+8. AI content tools
+   - <tool and model>: <price in the vendor's unit>. Free option: <...>. Terms: <...>. [N8]
 
 ## What changed since the bundled notes
 - <reference file name>, last checked YYYY-MM-DD: <what is now different> [N7]
