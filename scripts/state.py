@@ -459,6 +459,12 @@ def next_step(project, state):
         elif not os.path.isfile(os.path.join(project, STAGE_PRIMARY[sid])):
             out.update(step="generate", round=1,
                        reason="Stage output %s does not exist yet." % STAGE_PRIMARY[sid])
+        elif rec["gate"]["decision"] == "revise" and rec["factcheck_round"] == 0:
+            # Reopened at the gate: the old output is still on disk, so its
+            # existence says nothing about whether the change was made.
+            out.update(step="revise", round=1,
+                       reason="The founder asked for a change at the gate: %s Make it, then fact-check."
+                              % (rec["gate"]["note"] or "see their note."))
         elif rec["factcheck_round"] <= rec["rounds"]:
             if rec["rounds"] == 0:
                 out.update(step="fact-check", round=1, reason="Output exists but has not been fact-checked.")
@@ -690,15 +696,25 @@ def cmd_merge_sources(args):
             sid, _ = add_source(sources, rec.get("url", ""), rec.get("title"), rec.get("publisher"),
                                 rec.get("published"), rec.get("retrieved"), args.stage, args.by)
             mapping[key] = sid
+        # Read and rewrite in memory first. A missing document, or a ledger
+        # that does not validate, stops here with nothing changed on disk.
+        rewritten = []
         for doc in args.rewrite or []:
             doc_path = os.path.abspath(doc)
-            with open(doc_path, "r", encoding="utf-8") as fh:
-                text = fh.read()
+            try:
+                with open(doc_path, "r", encoding="utf-8") as fh:
+                    text = fh.read()
+            except OSError as exc:
+                raise StateError("Cannot read %s (%s). Nothing was changed." % (doc_path, exc.strerror))
             for key in sorted(mapping, key=len, reverse=True):
                 text = text.replace("[%s]" % key, "[%s]" % mapping[key])
                 text = text.replace('"%s"' % key, '"%s"' % mapping[key])
-            write_text(doc_path, text)
+            rewritten.append((doc_path, text))
+        # Ledger first: if the run dies between the two, running the command
+        # again finds the same urls and gives the same ids.
         save(project, state, sources)
+        for doc_path, text in rewritten:
+            write_text(doc_path, text)
     os.replace(pending_path, pending_path + ".merged")
     print(json.dumps({"mapping": mapping, "total_sources": len(sources["sources"])}))
 
@@ -785,6 +801,13 @@ def cmd_check(args):
         if rec["status"] != "in_progress":
             raise StateError("Stage %s is `%s`, not in_progress." % (args.stage, rec["status"]))
         problems = lint_stage(project, args.stage, sources)
+        round_no = rec["rounds"] + 1
+        report = review_path(project, args.stage, "factcheck")
+        if round_no > 1 and os.path.isfile(report):
+            with open(report, "r", encoding="utf-8", errors="replace") as fh:
+                if not re.search(r"^##\s+Round\s+%d\b" % round_no, fh.read(), re.M | re.I):
+                    problems.append("%s has no `## Round %d` section, so the changes have not been fact-checked. "
+                                    "Run the fact-checker for round %d." % (os.path.relpath(report, project), round_no, round_no))
         if problems:
             raise StateError("Check failed for %s:\n  - %s" % (args.stage, "\n  - ".join(problems)))
         rec["factcheck_round"] = rec["rounds"] + 1
@@ -874,6 +897,15 @@ def cmd_gate(args):
             rec["status"] = "passed"
         elif decision == "revise":
             archive_reviews(project, args.stage)
+            if is_da and state["objections"]:
+                # The case will be argued again, so its old objections and
+                # advice must not be mixed with the new ones.
+                target = os.path.join(project, "reviews", "archive", _dt.datetime.now().strftime("%Y%m%d-%H%M%S"))
+                os.makedirs(target, exist_ok=True)
+                write_json(os.path.join(target, "objections.json"),
+                           {"objections": state["objections"], "recommendation": state["recommendation"]})
+                state["objections"] = []
+                state["recommendation"] = {"value": None, "reason": None, "would_change_mind": []}
             rec.update(status="in_progress", rounds=0, factcheck_round=0, critic_score=None, critic_pass=None)
         elif decision == "kill":
             rec["status"] = "killed"
@@ -1008,6 +1040,9 @@ def cmd_objections_judge(args):
         for item in data["judgements"]:
             obj = find_objection(state, item.get("id"))
             status = item.get("status")
+            if obj["founder_answer"] is None:
+                raise StateError("%s has not been put to the founder yet, so it cannot be judged. Record an answer "
+                                 "first (%r if they have none)." % (obj["id"], NO_ANSWER))
             if status not in ("answered", "closed", "conceded"):
                 raise StateError("Judgement for %s must set status to answered, closed or conceded." % obj["id"])
             if status == "answered" and not (isinstance(item.get("rebuttal"), str) and len(item["rebuttal"].strip()) >= 20):
@@ -1143,8 +1178,13 @@ def self_test():
             quiet(cmd_merge_sources, ns(project=project, pending=pending, stage=stage, by="self-test",
                                         rewrite=[os.path.join(project, STAGE_PRIMARY[stage])]))
             fails("check without fact-check report (%s)" % stage, cmd_check, ns(project=project, stage=stage))
-            write_text(review_path(project, stage, "factcheck"), "# Fact-check\n")
+            write_text(review_path(project, stage, "factcheck"), "# Fact-check\n\n## Round 1\n")
             for i, line in enumerate(critic_lines, start=1):
+                if i > 1:
+                    fails("round %d needs its own fact-check (%s)" % (i, stage), cmd_check,
+                          ns(project=project, stage=stage))
+                    with open(review_path(project, stage, "factcheck"), "a", encoding="utf-8") as fh:
+                        fh.write("\n## Round %d\n" % i)
                 quiet(cmd_check, ns(project=project, stage=stage))
                 write_text(review_path(project, stage, "critic", i), "# Critic\n%s\n" % line)
                 quiet(cmd_record_critic, ns(project=project, stage=stage))
@@ -1156,7 +1196,27 @@ def self_test():
             check("citations rewritten", fh.read() == "Claim one [S1]. Claim two [S2].\n")
         check("awaiting gate after pass", load(project)["stages"]["intake"]["status"] == "awaiting_gate")
         check("next says gate", next_step(project, load(project))["step"] == "gate")
+        quiet(cmd_gate, ns(project=project, stage="intake", decision="revise", note="Wrong price."))
+        nxt = next_step(project, load(project))
+        check("a gate revision resumes at revise, not fact-check", nxt["step"] == "revise" and nxt["round"] == 1)
+        write_text(review_path(project, "intake", "factcheck"), "# Fact-check\n\n## Round 1\n")
+        quiet(cmd_check, ns(project=project, stage="intake"))
+        check("then the critic", next_step(project, load(project))["step"] == "critic")
+        write_text(review_path(project, "intake", "critic", 1), "# Critic\nverdict: pass\nscore: 0.9\n")
+        quiet(cmd_record_critic, ns(project=project, stage="intake"))
         quiet(cmd_gate, ns(project=project, stage="intake", decision="pass", note=None))
+
+        good = os.path.join(project, "research", "freshness", "atomic.md")
+        atomic = os.path.join(project, "research", "freshness", "atomic.sources.json")
+        write_text(good, "Claim [N1].\n")
+        write_json(atomic, {"N1": {"url": "https://example.org/atomic", "title": "D", "publisher": "Example"}})
+        before = len(load_sources(project)["sources"])
+        fails("merge-sources stops when a document is missing", cmd_merge_sources,
+              ns(project=project, pending=atomic, stage="intake", by="self-test", rewrite=[good, good + ".gone"]))
+        with open(good, encoding="utf-8") as fh:
+            check("and changes nothing", fh.read() == "Claim [N1].\n" and len(load_sources(project)["sources"]) == before)
+        os.remove(good)
+        os.remove(atomic)
 
         doc = os.path.join(project, "research", "freshness", "bad-date.md")
         bad_pending = os.path.join(project, "research", "freshness", "bad-date.sources.json")
@@ -1200,6 +1260,9 @@ def self_test():
         write_json(judge, {"judgements": [{"id": "O1", "status": "closed",
                                            "closing_reason": "Founder showed three signed pilot contracts."}]})
         fails("cannot close an unanswered objection", cmd_objections_judge, ns(project=project, file=judge))
+        write_json(judge, {"judgements": [{"id": "O1", "status": "answered",
+                                           "rebuttal": "The founder has not been asked about this yet."}]})
+        fails("cannot judge an objection nobody was asked", cmd_objections_judge, ns(project=project, file=judge))
         answers = os.path.join(project, "02-devils-advocate", "answers-r1.json")
         write_json(answers, {"O1": "We will work hard and be better.", "O2": NO_ANSWER})
         quiet(cmd_objections_answer, ns(project=project, file=answers))
@@ -1216,6 +1279,18 @@ def self_test():
                                "would_change_mind": ["Ten paying customers the competitor cannot serve."]}})
         quiet(cmd_objections_judge, ns(project=project, file=judge))
         check("kill recommendation stored", load(project)["recommendation"]["value"] == "kill")
+
+        snapshot = {n: read_json(os.path.join(project, n)) for n in ("state.json", "sources.json")}
+        shutil.copytree(os.path.join(project, "reviews"), os.path.join(base, "reviews-copy"))
+        quiet(cmd_gate, ns(project=project, stage="devils-advocate", decision="revise", note="You missed a rival."))
+        state = load(project)
+        check("revising stage 2 clears the old objections", state["objections"] == [] and state["recommendation"]["value"] is None)
+        kept = [n for _, _, names in os.walk(os.path.join(project, "reviews", "archive")) for n in names]
+        check("and keeps a copy", "objections.json" in kept)
+        shutil.rmtree(os.path.join(project, "reviews"))
+        shutil.move(os.path.join(base, "reviews-copy"), os.path.join(project, "reviews"))
+        for n, data in snapshot.items():
+            write_json(os.path.join(project, n), data)
 
         quiet(cmd_gate, ns(project=project, stage="devils-advocate", decision="pass", note="I accept the risk."))
         state = load(project)
@@ -1368,6 +1443,11 @@ def main(argv=None):
         result = args.func(args)
     except StateError as exc:
         sys.stderr.write("error: %s\n" % exc)
+        return 1
+    except (KeyError, TypeError, AttributeError) as exc:
+        sys.stderr.write("error: the project files are damaged or from another version (%s: %s). "
+                         "Run `state.py validate <project>` to see what is wrong. Nothing was changed.\n"
+                         % (type(exc).__name__, exc))
         return 1
     return result or 0
 

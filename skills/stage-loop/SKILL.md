@@ -51,7 +51,7 @@ Where a stage skill says to edit `state.json` or `sources.json`, or to set a sta
 | `generate` | Step 2 |
 | `fact-check` | Step 3 |
 | `critic` | Step 4 |
-| `revise` | Step 4, "If the critic failed" |
+| `revise` | Step 4, "If the critic failed". When `reason` says the founder asked for a change at the gate, there is no critic report: make the founder's change, then go to step 3 |
 | `gate` | Step 5 |
 
 ## Step 1: scout (freshness check)

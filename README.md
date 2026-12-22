@@ -51,7 +51,16 @@ git clone https://github.com/samirwkassir-netizen/accelerator-agent
 claude --plugin-dir ./accelerator-agent
 ```
 
-## Quick start (60 seconds)
+## Try the quick test first
+
+```text
+/accelerator:quick a subscription box for Lebanese olive oil in Paris
+```
+
+It asks five questions, searches the web, and gives you one page: the closest rival and its price, how many customers you need to cover your costs, the three hardest questions, a plain call, and one test to run this week. It uses a small part of what a full run uses. No second agent checks it, so open the links yourself. If the idea survives, `/accelerator:start` keeps your answers and does the full job.
+
+## The full run
+
 
 1. Make an empty folder for your idea and start Claude Code in it.
 2. Type `/accelerator:start` followed by your idea in a sentence or two.
@@ -76,7 +85,7 @@ Each stage is its own command, so you can run one on its own once the stages bef
 | 7 | `/accelerator:investor-deck` | An animated pitch deck in a single HTML file, with every number taken from the sources ledger or the forecast model. | [docs](docs/stages/07-investor-deck.md) |
 | 8 | `/accelerator:launch-kit` | A landing page (free hosting, GitHub Pages included), an Instagram analysis, a social media plan, a content calendar, AI content tool costs, and delivery or chatbot options. | [docs](docs/stages/08-launch-kit.md) |
 
-Two more commands: `/accelerator:start` runs the stages in order and resumes a run, and `/accelerator:status` shows where a run stands.
+Three more commands: `/accelerator:quick` gives a one-page answer, `/accelerator:start` runs the stages in order and resumes a run, and `/accelerator:status` shows where a run stands.
 
 ## How quality is checked
 
@@ -132,7 +141,7 @@ For tests and scripted runs, the founder's answers and gate choices can come fro
 
 ```
 .claude-plugin/     plugin.json and marketplace.json
-skills/             one folder per stage, plus start, status and the shared stage-loop
+skills/             one folder per stage, plus quick, start, status and the shared stage-loop
                     stages 6 to 8 carry their own script: build_model.py, build_deck.py, check_kit.py
 agents/             scout, market-researcher, devils-advocate, funding-researcher, fact-checker, critic
 scripts/state.py    the state tool

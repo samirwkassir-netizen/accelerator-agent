@@ -40,6 +40,8 @@ Ask 3 to 5 questions. Each must be answerable with a fact, a name or a number, a
 
 ## C. Collect the facts
 
+If the founder comes from a quick test (the arguments or message name a file in `accelerator-quick/`), read that file first. Its "What you told me" section holds the founder's own answers: use them, and ask only for what is still missing. Do not reuse its research as fact.
+
 These twelve facts make the intake record. Take each from what the founder already said or from founder.md. Ask only for what is missing.
 
 1. The idea in one or two sentences: what is sold.
@@ -60,6 +62,7 @@ These twelve facts make the intake record. Take each from what the founder alrea
 
 ## D. Create the project
 
+0. If P already exists (the founder is reworking the idea, or intake was interrupted), keep it: skip items 1 and 2, and add `--one-liner "<the changed idea>" --type <type>` to the command in item 5. Never create a second folder for a changed idea.
 1. Slug: use `Slug:` from founder.md if present, otherwise `STATE slug "<the one-sentence idea>"`.
 2. `STATE init "<absolute path of the working folder>" --one-liner "<fact 1, one sentence>" --type <fact 12> --slug <slug>`. It prints P. If it says the project already exists, use that P and continue from `STATE next P`.
 3. File mode: write the founder's file or message, word for word, to `P/founder.md` (skip if it is already there).

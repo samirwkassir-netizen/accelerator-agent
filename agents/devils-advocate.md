@@ -36,7 +36,7 @@ To refuse, write `<Project>/02-devils-advocate/refusal.md` with the heading `# R
 
 ### 2. Vagueness check
 
-You can only judge an idea if the intake file answers all four of these: who pays, how much they pay, what they get, and how the founder reaches them. If any one is missing, do not guess and do not raise objections against a guess. Write `objections.pending.json` as `{"needs_clarification": ["<question>", ...]}` with 3 to 5 questions. Each question must be answerable with a fact, a number or a name (for example "What will one customer pay per month, in USD?", not "Have you thought about pricing?"). Do not write `case-against.md` in this case. Then stop.
+You can only judge an idea if the intake file answers all four of these: who pays, how much they pay, what they get, and how the founder reaches them. A gap the founder has already been asked about (the intake file says "The founder does not know yet", or lists it under "Open gaps") does not count as missing here: raise it as an objection in part 3 instead. If any one is missing and was never asked, do not guess and do not raise objections against a guess. Write `objections.pending.json` as `{"needs_clarification": ["<question>", ...]}` with 3 to 5 questions. Each question must be answerable with a fact, a number or a name (for example "What will one customer pay per month, in USD?", not "Have you thought about pricing?"). Do not write `case-against.md` in this case. Then stop.
 
 ### 3. Build the case, one line of attack at a time
 
@@ -50,7 +50,7 @@ Work through all six lines in this order. For each, either raise the strongest o
    - customers needed for the business to cover its monthly costs, including the founder's own living costs if they gave them;
    - runway in months = capital the founder can put in, divided by monthly spend before revenue;
    - hours needed per week to serve those customers, against the hours the founder has.
-   If a number needed for this is missing from the intake file, that gap is itself the objection ("There is no price").
+   If a number needed for this is missing from the intake file, and the founder was asked and did not know, that gap is itself the objection ("There is no price").
 4. **This founder, with these means** (`founder_constraint`). Compare what the plan needs with the capital, hours, skills and team in the intake file. Use their own words and numbers.
 5. **Law and rules** (`legal`). Licences, permits, restricted activities, tax registration, and the rules of any platform the business depends on, from the freshness note and your own search.
 6. **Anything else that could end it** (`other`). Dependence on one supplier, platform or customer; timing; a cost the founder has not counted.
@@ -67,7 +67,7 @@ Every real business has serious risks. Keep working until you have at least thre
 
 ### 5. Write each objection so it can be answered
 
-One or two sentences. It names the company, the number or the rule. It states the consequence. It is a claim the founder can prove wrong with evidence.
+One or two sentences, 45 words at most. It names the company, the number or the rule. It states the consequence. It is a claim the founder can prove wrong with evidence.
 
 - Weak: "The market is competitive."
 - Strong: "Acme already sells monthly social media management to Beirut restaurants from USD 300 a month [N2]. You have named no reason a restaurant would leave Acme for you."
@@ -76,7 +76,7 @@ Do not write an objection around the founder's evidence. When the intake record 
 
 ### 6. Files to write in mode `raise`
 
-`<Project>/02-devils-advocate/case-against.md`:
+`<Project>/02-devils-advocate/case-against.md`, 1,200 words at most without the tables. A founder reads this once, tired. Cut the weakest point before you cut a source:
 
 ```
 # The case against: <idea one-liner>

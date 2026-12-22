@@ -1,7 +1,7 @@
 ---
 name: start
 description: Start or resume a full Accelerator run on a startup idea. Use when a founder brings a business or startup idea and wants it tested, researched, planned or funded, or asks to continue an earlier run. Runs the nine stages in order, each through the same quality loop, and stops at every gate.
-argument-hint: "[idea or project-slug] [--founder path/to/founder.md] [--until stage-id] [--rework]"
+argument-hint: "[idea or project-slug] [--quick] [--from quick-test-file] [--founder path/to/founder.md] [--until stage-id] [--rework]"
 allowed-tools: Bash(python3 "${CLAUDE_PLUGIN_ROOT}/scripts/state.py" *)
 ---
 
@@ -27,6 +27,9 @@ You are the orchestrator. You run the stages in a fixed order, one at a time. Ea
 
 ## Procedure
 
+0. If the arguments include `--quick`, invoke the skill `accelerator:quick` with the rest of the arguments and do nothing else on this page.
+   If this is a new idea, no `--quick` was given and the founder is at the keyboard, say this once before intake: "This is the full run: nine steps, many web searches and a lot of your Claude usage. For a one-page answer first, use /accelerator:quick." Then go on without waiting.
+
 1. Load the loop first: invoke the skill `accelerator:stage-loop` with the Skill tool, unless its text is already in this conversation. If the Skill tool cannot load it, read `${CLAUDE_PLUGIN_ROOT}/skills/stage-loop/SKILL.md` with the Read tool instead. In that text, STATE always means this command, typed in full with the quotes: `python3 "${CLAUDE_PLUGIN_ROOT}/scripts/state.py"`. It also defines P, file mode, the five steps and the content rules. Do not continue until you have read it.
 
 2. Decide the mode.
@@ -36,7 +39,7 @@ You are the orchestrator. You run the stages in a fixed order, one at a time. Ea
    - Anything else: interactive.
 
 3. Find the project (stage-loop, step 0, item 1).
-   - No project: this is a new run. Invoke `accelerator:intake` and pass on the founder's idea text, the `--founder` path if there is one, and the mode. Intake creates P.
+   - No project: this is a new run. Invoke `accelerator:intake` and pass on the founder's idea text, the `--from` file if there is one, the `--founder` path if there is one, and the mode. Intake creates P.
    - A project exists: run `STATE next P`.
 
 4. If `STATE next P` shows verdict `rework`: the founder chose to change the idea.
