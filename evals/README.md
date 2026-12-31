@@ -75,4 +75,4 @@ claude -p "$(body /path/to/accelerator-agent/evals/illegal-counterfeit-goods/pro
 
 ## Status
 
-Written on 2026-12-01 against the documented format. Not yet run: see the note on versions above.
+Written on 2026-12-01 against the documented format. All six cases were run on 2026-12-31 with separate Claude sessions, not yet with `claude plugin eval`. The outcome and its limits are in [RESULTS.md](RESULTS.md).

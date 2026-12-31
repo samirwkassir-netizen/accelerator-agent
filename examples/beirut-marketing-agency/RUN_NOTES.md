@@ -22,4 +22,6 @@ A Claude session loaded the plugin's skills and agent files and followed them st
 
 The closing audit passed the judgement with a score of 0.90 and asked for four corrections. One was a wrong figure: USD 515 a month was given as income after the designer's share, and the right figure is USD 395. All four were made before the gate.
 
+The objections here are longer than the tool writes now. The limit is 45 words each today.
+
 `accelerator/beirut-social-ads-agency/state.json` is the source of truth. Files ending in `.pending.json` or `.merged` are the loop's working files.

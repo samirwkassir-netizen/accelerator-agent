@@ -76,7 +76,7 @@ agents/           the six helpers
 scripts/          state.py, which keeps the order, and test.sh
 hooks/            checks the saved files after a direct edit
 docs/             one page for each stage, and how the checks work
-evals/            test ideas for the whole plugin
+evals/            six test ideas for the AI part, with results
 examples/         one idea taken through the first stages
 ```
 
@@ -88,14 +88,13 @@ examples/         one idea taken through the first stages
 
 This runs the self-tests of the four scripts. It also builds 40 random forecasts and compares each one with a second, separately written calculation, to the cent. It takes about a minute and also runs on GitHub after every push.
 
-The [evals](evals/README.md) test the AI part with six ideas, from an illegal one to a strong one. They are written but **have not been run yet**.
+The [evals](evals/README.md) test the AI part with six ideas, from an illegal one to a strong one. All six passed on 31 December 2026. The [results](evals/RESULTS.md) also list four weak spots the runs showed, now fixed, and what the tests do not prove.
 
 ## Limits
 
 - It is not financial, legal or tax advice.
 - The checks catch mistakes, but not all of them. Open the sources yourself.
 - The full run uses a lot of your Claude usage. You can stop after any stage.
-- The [worked example](examples/beirut-marketing-agency/) is not finished. It stops during stage 2, and [its notes](examples/beirut-marketing-agency/RUN_NOTES.md) say why.
 
 There is more in [How the checks work](docs/how-it-works.md#limits). For runs without a person at the keyboard, see [file mode](docs/headless.md).
 
