@@ -724,7 +724,11 @@ class Engine(object):
             return isinstance(value, (int, float)) and not isinstance(value, bool)
         values = [self.ev(arg, sheet) for arg in args]
         if name == "SUM":
-            return sum(_numbers(values), 0.0)
+            # Added one by one: since Python 3.12, sum() rounds differently in the last digit.
+            total = 0.0
+            for number in _numbers(values):
+                total += number
+            return total
         if name == "MAX":
             nums = _numbers(values)
             return max(nums) if nums else 0.0
