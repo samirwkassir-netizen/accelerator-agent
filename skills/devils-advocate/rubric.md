@@ -30,7 +30,7 @@ Scale: each criterion scores 2 (pass), 1 (partly) or 0 (fail). The stage passes 
 
 ## C7. Severity is honest
 - Pass: at least three objections are `major` or `fatal`, or the section "Where I found no strong objection" lists the searches run. `fatal` is used only where the business cannot work if the objection stands. Every `major` or `fatal` objection rests on a source or on arithmetic, not only on a detail the founder has not stated. Where the intake record holds a fact that speaks to an objection, the case names that fact and the objection is not reworded to step around it. There are no more than 10 objections.
-- Automatic fail: every objection is `minor` and no searches are listed, or more than 10 objections are raised.
+- Automatic fail: every objection is `minor` and no searches are listed, or more than 10 objections are raised, or an objection is `fatal` although it defeats only one claim or one part of the plan. One `fatal` objection alone turns the recommendation into `kill`, so a wrong one changes the verdict. The required change names the objection and says `major`.
 
 ## C8. Each objection can be answered with evidence
 - Pass: each objection is one or two sentences, names the company, number or rule, states the consequence, and could be proven wrong by a fact.

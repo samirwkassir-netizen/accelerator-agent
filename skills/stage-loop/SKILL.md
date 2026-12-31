@@ -126,7 +126,7 @@ Write: P/reviews/NN-ID.critic-r<round>.md
 
 Then run `STATE record-critic P ID` and do what it prints:
 
-- **Passed.** Go to step 5.
+- **Passed.** Go to step 5. Do not edit the output any more, not even its wording: what the founder reads must be what was checked. Put anything you still want to say in the gate summary.
 - **If the critic failed and rounds are left.** Read the report's "Required changes". Make every one of them and nothing else. If a change needs a new fact, get it the same way step 2 did, with a citation. Then run step 3 again with the next round number (the fact-checker checks only new and changed claims), then step 4 again.
 - **Failed for the last time (round 3).** Stop revising. Go to step 5. The gate summary must open with: `This stage did not pass its quality check after 3 rounds.` followed by the failed criteria, copied from the critic's report.
 

@@ -140,7 +140,7 @@ Then get the decision.
 
 Record it: `STATE gate P devils-advocate --decision <pass|rework|stop|kill> --note "<the founder's words, or 'File mode: founder.md gate policy'>"`
 
-STATE sets the verdict: `proceed`, `proceed_against_advice`, `rework` or `killed`. End with one line that states the verdict and points to `P/README.md` and `P/02-devils-advocate/objections.md`.
+STATE sets the verdict: `proceed`, `proceed_against_advice`, `rework` or `killed`. End with one line that states the verdict and points to `P/README.md` and `P/02-devils-advocate/objections.md`. Then say how to come back: after `rework`, change the idea and run `/accelerator:start --rework`; after `kill`, this project stays closed, and a changed idea starts as a new project with a new name. `STATE rework` refuses a killed project, so never suggest it.
 
 ## What later stages do with open objections
 

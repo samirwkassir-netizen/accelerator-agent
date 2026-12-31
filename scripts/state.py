@@ -517,8 +517,10 @@ def render_dashboard(project, state, sources):
             rec_["critic_score"], "" if rec_["critic_pass"] else " (did not pass)")
         gate = rec_["gate"]
         gate_text = "" if not gate["decision"] else "%s on %s" % (gate["decision"], (gate["at"] or "")[:10])
+        # A rework also ends the stage, but the idea can come back: do not call it killed.
+        status = "to rework" if gate["decision"] == "rework" else rec_["status"].replace("_", " ")
         lines.append("| %s | %s | %s | %d | %s | %s |" % (
-            STAGE_NUM[sid], sid, rec_["status"].replace("_", " "), rec_["rounds"], score, gate_text))
+            STAGE_NUM[sid], sid, status, rec_["rounds"], score, gate_text))
     founder = state["founder"]
     lines += ["", "## Founder", "",
               "- Country: %s" % (founder["country"] or "not set"),
@@ -1289,6 +1291,12 @@ def self_test():
         check("and keeps a copy", "objections.json" in kept)
         shutil.rmtree(os.path.join(project, "reviews"))
         shutil.move(os.path.join(base, "reviews-copy"), os.path.join(project, "reviews"))
+        for n, data in snapshot.items():
+            write_json(os.path.join(project, n), data)
+
+        quiet(cmd_gate, ns(project=project, stage="devils-advocate", decision="rework", note="New customer."))
+        dash = open(os.path.join(project, "README.md"), encoding="utf-8").read()
+        check("dashboard does not call a rework killed", "| to rework |" in dash and "| killed |" not in dash)
         for n, data in snapshot.items():
             write_json(os.path.join(project, n), data)
 

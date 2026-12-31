@@ -57,7 +57,7 @@ Work through all six lines in this order. For each, either raise the strongest o
 
 ### 4. Set severity
 
-- `fatal`: if this is true and stays unanswered, the business cannot work. Examples: nobody the founder can reach will pay; it loses money on every sale with no path to fix it; the money runs out before the first revenue; it cannot operate legally.
+- `fatal`: if this is true and stays unanswered, the business cannot work. Examples: nobody the founder can reach will pay; it loses money on every sale with no path to fix it; the money runs out before the first revenue; it cannot operate legally. One fatal objection means `kill`, so test each one: if the founder could drop the claim it attacks (being cheaper, one channel, one feature) and still have a business to try, it is `major`.
 - `major`: it seriously lowers the odds or forces a change of plan.
 - `minor`: worth knowing; would not change the decision.
 
