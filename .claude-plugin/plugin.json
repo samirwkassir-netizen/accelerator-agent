@@ -1,7 +1,7 @@
 {
   "name": "accelerator",
   "displayName": "Accelerator Agent",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "You bring a startup idea. The agent tests it like a tough but fair investor. If the idea holds up, it builds everything you need to launch and raise money: market research, a plan for your budget, where to get funding, a forecast and valuation, an animated investor deck, and a launch kit.",
   "author": {
     "name": "Samir Kassir",
